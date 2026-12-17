@@ -6,6 +6,9 @@
   <meta name="artifact-type" content="narrative">
   <meta name="design-style" content="charter">
   <title>二零二七澳門《廣告法》新制全解｜第 7/2026 號法律及施行細則實務指南</title>
+  <link rel="alternate" hreflang="zh-Hant" href="https://macau-advertising-law-2027.joaocki.workers.dev/">
+  <link rel="alternate" hreflang="en" href="https://macau-advertising-law-2027.joaocki.workers.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://macau-advertising-law-2027.joaocki.workers.dev/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
@@ -890,13 +893,28 @@
         scroll-behavior: auto !important;
       }
     }
+    /* Language switcher */
+    .title-topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-md); }
+    .title-topbar .title-kicker { flex: 1 1 auto; min-width: 0; }
+    .lang-switch { flex: 0 0 auto; display: inline-flex; border: 1px solid var(--outline); border-radius: 999px; overflow: hidden; font-family: var(--font-label); font-size: var(--label-size); font-weight: 600; line-height: 1; }
+    .lang-switch a { display: inline-block; padding: 6px 14px; color: var(--on-primary-muted); text-decoration: none; }
+    .lang-switch a + a { border-left: 1px solid var(--outline); }
+    .lang-switch a:hover { color: var(--on-primary); background-color: rgba(255, 255, 255, 0.08); }
+    .lang-switch a[aria-current="page"] { background-color: var(--on-primary-brass); color: var(--primary); }
+    .title-note { font-size: var(--label-size); font-style: italic; color: var(--on-primary-muted); max-width: 68ch; margin: calc(-1 * var(--space-sm)) 0 var(--space-lg) 0; }
   </style>
 </head>
 <body>
 
   <header class="title-band">
     <div class="title-band-inner">
-      <p class="title-kicker">澳門特別行政區法律實務解析 · 第 7/2026 號法律及第 36/2026 號行政法規</p>
+      <div class="title-topbar">
+        <p class="title-kicker">澳門特別行政區法律實務解析 · 第 7/2026 號法律及第 36/2026 號行政法規</p>
+        <nav class="lang-switch" aria-label="語言切換">
+          <a href="/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">中文</a>
+          <a href="/en/" lang="en" hreflang="en">EN</a>
+        </nav>
+      </div>
       <h1>二零二七澳門《廣告法》新制全解</h1>
       <p class="lede">由傳統店鋪招牌到線上直播行銷，由強制民事責任保險到「先勸誡、後處罰」執法轉向——整理全澳廣告活動在二零二七年一月一日新制生效前的合規邊界、計算標準與銜接手續。</p>
       <div class="meta-strip">

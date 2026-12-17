@@ -1,0 +1,2284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="charter">
+  <title>Macao's 2027 Advertising Law: The Complete Guide | Law No. 7/2026 and Implementing Rules — A Practical Guide</title>
+  <link rel="alternate" hreflang="zh-Hant" href="https://macau-advertising-law-2027.joaocki.workers.dev/">
+  <link rel="alternate" hreflang="en" href="https://macau-advertising-law-2027.joaocki.workers.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://macau-advertising-law-2027.joaocki.workers.dev/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Charter) */
+      --background: #f7f4ec;
+      --surface-container-low: #fffdf8;
+      --surface-container: #ece5d4;
+      --surface-container-high: #e3dac4;
+
+      /* Ink */
+      --on-surface: #1c1f26;
+      --on-surface-variant: #4f5360;
+
+      /* Rules */
+      --outline: #b08d57;
+      --outline-variant: #d9cfb8;
+
+      /* Accents */
+      --primary: #14213d;
+      --on-primary: #f7f4ec;
+      --on-primary-muted: #d4d9e4;
+      --on-primary-brass: #e0c79c;
+      --primary-container: #e3e6ee;
+      --on-primary-container: #14213d;
+      --primary-hover: #0e182e;
+      --secondary: #2d5a4a;
+      --secondary-soft: #e6efe9;
+      --tertiary: #8a6a35;
+      --error: #9b2c2c;
+      --error-soft: #f9ebeb;
+      --on-error: #f7f4ec;
+
+      /* Data series */
+      --data-1: #14213d;
+      --data-2: #8a6a35;
+      --data-3: #2d5a4a;
+      --data-4: #5b7aa0;
+      --data-context: #c2bba9;
+
+      /* Fonts */
+      --font-headline: 'Libre Caslon Text', 'Noto Serif TC', serif;
+      --font-body: 'Inter', 'Noto Sans TC', sans-serif;
+      --font-label: 'Inter', 'Noto Sans TC', sans-serif;
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      /* Style effects */
+      --brass-rule: 2px solid var(--outline);
+      --brass-rule-thick: 3px solid var(--outline);
+      --hairline: 1px solid var(--outline-variant);
+      --leaf-underline: 0 1px 0 var(--outline-variant);
+      --navy-rule: 1px solid var(--primary);
+
+      /* Shared semantic & focus tokens */
+      --positive: #2d5a4a;
+      --warning: #9a5b13;
+      --warning-soft: #fbf3e4;
+      --focus: #14213d;
+
+      /* Type scale (Narrative, tuned for CJK clarity) */
+      --display-size: clamp(2rem, 1.4rem + 2.5vw, 3.25rem);
+      --headline-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.05rem);
+      --subhead-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+      --body-size: clamp(1rem, 0.96rem + 0.15vw, 1.0625rem);
+      --label-size: 0.8125rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .title-band :focus-visible {
+      outline: 2px solid var(--on-primary-brass);
+      outline-offset: 2px;
+    }
+
+    /* Title Band (Charter treatment 1 & 2) */
+    .title-band {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      padding: var(--space-2xl) var(--space-lg) var(--space-xl);
+      border-bottom: var(--brass-rule-thick);
+    }
+    .title-band-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .title-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-primary-brass);
+      letter-spacing: 0;
+      margin: 0 0 var(--space-sm) 0;
+    }
+    .title-band h1 {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--on-primary);
+      margin: 0 0 var(--space-md) 0;
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline);
+    }
+    .title-band .lede {
+      font-size: var(--subhead-size);
+      line-height: 1.55;
+      color: var(--on-primary-muted);
+      max-width: 68ch;
+      margin: 0 0 var(--space-lg) 0;
+    }
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md) var(--space-xl);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline);
+      font-size: var(--label-size);
+      color: var(--on-primary-muted);
+    }
+    .meta-item {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+    .meta-item strong {
+      color: var(--on-primary-brass);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Main Asymmetric Grid */
+    .page-grid {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-2xl);
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+      align-items: start;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Sidebar TOC */
+    .toc-rail {
+      position: sticky;
+      top: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .toc-box {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-md);
+      border-radius: var(--rounded-lg);
+    }
+    .toc-heading {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-sm) 0;
+      padding-bottom: var(--space-xs);
+      border-bottom: var(--hairline);
+    }
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .toc-link {
+      display: block;
+      padding: var(--space-xs) 0;
+      font-size: var(--label-size);
+      color: var(--on-surface);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .toc-link:hover {
+      color: var(--primary);
+      border-bottom-color: var(--outline);
+    }
+    .toc-link.is-active {
+      color: var(--primary);
+      font-weight: 700;
+      border-bottom: var(--brass-rule);
+    }
+    .toc-progress-bar {
+      width: 100%;
+      height: 6px;
+      background-color: var(--surface-container);
+      margin: var(--space-sm) 0 var(--space-xs);
+      overflow: hidden;
+    }
+    .toc-progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .toc-progress-text {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+      margin: 0;
+    }
+
+    /* Editorial Main Column */
+    .editorial-main {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2xl);
+    }
+
+    /* Typography helpers */
+    .prose {
+      max-width: 66ch;
+      margin: 0 0 var(--space-md) 0;
+      color: var(--on-surface);
+    }
+    .prose-lead {
+      max-width: 66ch;
+      font-size: var(--subhead-size);
+      line-height: 1.55;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-lg) 0;
+    }
+    .inline-link {
+      color: var(--primary);
+      text-decoration: underline;
+      text-decoration-color: var(--outline);
+      text-underline-offset: 3px;
+      transition: text-decoration-thickness var(--dur-micro) var(--ease-out);
+    }
+    .inline-link:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    /* Section Headings (Charter treatment 5) */
+    .section-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      scroll-margin-top: var(--space-lg);
+    }
+    .section-head {
+      border-top: var(--brass-rule);
+      padding-top: var(--space-md);
+      border-bottom: var(--hairline);
+      padding-bottom: var(--space-sm);
+    }
+    .section-kicker {
+      display: block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+      margin-bottom: var(--space-xs);
+    }
+    .section-head h2 {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 400;
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    h3 {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--primary);
+      margin: var(--space-sm) 0 var(--space-xs) 0;
+    }
+
+    /* Figure Cards (Charter treatment 3 & 4) */
+    .figure-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .figure-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+    }
+    .figure-value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+      font-weight: 400;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums lining-nums;
+      color: var(--on-surface);
+    }
+    .figure-delta {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+      margin-top: var(--space-xs);
+    }
+    .figure-delta--positive {
+      color: var(--secondary);
+    }
+
+    /* Stamp Tags */
+    .stamp-tag {
+      display: inline-block;
+      border: 1px solid var(--outline);
+      background-color: transparent;
+      color: var(--tertiary);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      line-height: 1.2;
+    }
+    .stamp-tag--navy {
+      border-color: var(--primary);
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .stamp-tag--positive {
+      border-color: var(--secondary);
+      background-color: var(--secondary-soft);
+      color: var(--secondary);
+    }
+    .stamp-tag--error {
+      border-color: var(--error);
+      background-color: var(--error-soft);
+      color: var(--error);
+    }
+    .stamp-tag--warning {
+      border-color: var(--warning);
+      background-color: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      font-size: var(--label-size);
+      font-weight: 600;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+    }
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary);
+      border: var(--navy-rule);
+    }
+    .btn-secondary:hover {
+      background-color: var(--primary-container);
+    }
+    .btn-choice {
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      text-align: left;
+      justify-content: flex-start;
+    }
+    .btn-choice:hover {
+      background-color: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .btn-choice.is-selected {
+      background-color: var(--primary-container);
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      box-shadow: inset 3px 0 0 var(--primary);
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    /* Interactive Explorer Containers */
+    .explorer-shell {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .explorer-menu {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .detail-leaf {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .detail-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--hairline);
+    }
+    .detail-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0;
+    }
+    .detail-subtitle {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: var(--space-xs) 0 0 0;
+    }
+
+    .rule-columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .rule-group-title {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-sm) 0;
+      padding-bottom: var(--space-xs);
+      border-bottom: var(--hairline);
+    }
+    .clean-list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .clean-list li {
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+    }
+
+    /* Callout / Mandatory Warning Box */
+    .callout-leaf {
+      background-color: var(--surface-container);
+      border-left: 3px solid var(--outline);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded);
+    }
+    .callout-leaf--error {
+      background-color: var(--error-soft);
+      border-left-color: var(--error);
+    }
+    .callout-title {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs) 0;
+    }
+    .callout-text {
+      font-size: 0.9375rem;
+      margin: 0;
+      color: var(--on-surface);
+      white-space: pre-line;
+    }
+
+    /* Tables (Charter style: no vertical lines, surface-container-high header, pale hairlines) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-bottom: var(--brass-rule);
+    }
+    table.charter-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      background-color: var(--surface-container-low);
+    }
+    .charter-table thead th {
+      background-color: var(--surface-container-high);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--brass-rule);
+    }
+    .charter-table thead th.num,
+    .charter-table tbody td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .charter-table tbody td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--hairline);
+      vertical-align: top;
+      color: var(--on-surface);
+    }
+    .charter-table tbody tr:hover {
+      background-color: var(--surface-container);
+    }
+
+    /* Sector Pill/Choice Bar */
+    .choice-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* Calculator Layout */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .calc-inputs {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--hairline);
+    }
+    .preset-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: var(--label-size);
+      font-weight: 500;
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      cursor: pointer;
+    }
+    .preset-btn:hover {
+      background-color: var(--surface-container-high);
+      border-color: var(--outline);
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .field-hint {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    .charter-select,
+    .charter-number {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      font-size: 0.9375rem;
+    }
+    .charter-select {
+      padding-right: var(--space-xl);
+    }
+    .charter-select:focus,
+    .charter-number:focus {
+      border-color: var(--primary);
+    }
+    .slider-pair {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 104px;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .charter-range {
+      width: 100%;
+      height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm);
+      background-color: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      cursor: pointer;
+    }
+    .checkbox-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    /* Result Schedule Rows */
+    .summary-list {
+      display: flex;
+      flex-direction: column;
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      padding: var(--space-sm) 0;
+      border-bottom: var(--hairline);
+    }
+    .summary-key {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      flex-shrink: 0;
+    }
+    .summary-val {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--on-surface);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Chart Container */
+    .chart-panel {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .chart-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+    .chart-box {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+      height: 380px;
+    }
+
+    /* Checklist */
+    .checklist-card {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .checklist-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+    }
+    .checklist-items {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .check-item {
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: start;
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid var(--outline-variant);
+      background-color: var(--background);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-item:hover {
+      background-color: var(--surface-container);
+    }
+    .check-item.is-done {
+      background-color: var(--secondary-soft);
+      border-color: var(--secondary);
+    }
+    .check-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+    .check-item-title {
+      font-weight: 600;
+      color: var(--on-surface);
+      display: block;
+    }
+    .check-item-desc {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      display: block;
+      margin-top: 2px;
+    }
+    .inline-status {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      min-height: 1.2em;
+    }
+
+    /* Footer */
+    .source-footer {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: var(--space-lg) var(--space-lg) var(--space-2xl);
+      border-top: var(--brass-rule);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+      line-height: 1.6;
+    }
+
+    /* Container Queries */
+    .card-wrapper { container-type: inline-size; }
+    @container (max-width: 520px) {
+      .summary-row {
+        flex-direction: column;
+        gap: var(--space-xs);
+      }
+      .summary-val {
+        text-align: left;
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+      }
+      aside {
+        display: none;
+      }
+      .explorer-shell,
+      .calc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+        padding: var(--space-md);
+      }
+      aside {
+        display: none;
+      }
+      body {
+        padding: 0;
+      }
+      .title-band {
+        padding: var(--space-xl) var(--space-md) var(--space-lg);
+      }
+      .check-item {
+        grid-template-columns: 24px minmax(0, 1fr);
+      }
+      .check-item .stamp-tag {
+        grid-column: 2;
+        justify-self: start;
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    /* Language switcher */
+    .title-topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-md); }
+    .title-topbar .title-kicker { flex: 1 1 auto; min-width: 0; }
+    .lang-switch { flex: 0 0 auto; display: inline-flex; border: 1px solid var(--outline); border-radius: 999px; overflow: hidden; font-family: var(--font-label); font-size: var(--label-size); font-weight: 600; line-height: 1; }
+    .lang-switch a { display: inline-block; padding: 6px 14px; color: var(--on-primary-muted); text-decoration: none; }
+    .lang-switch a + a { border-left: 1px solid var(--outline); }
+    .lang-switch a:hover { color: var(--on-primary); background-color: rgba(255, 255, 255, 0.08); }
+    .lang-switch a[aria-current="page"] { background-color: var(--on-primary-brass); color: var(--primary); }
+    .title-note { font-size: var(--label-size); font-style: italic; color: var(--on-primary-muted); max-width: 68ch; margin: calc(-1 * var(--space-sm)) 0 var(--space-lg) 0; }
+  </style>
+</head>
+<body>
+
+  <header class="title-band">
+    <div class="title-band-inner">
+      <div class="title-topbar">
+        <p class="title-kicker">Macao SAR Legal Practice Analysis · Law No. 7/2026 and Administrative Regulation No. 36/2026</p>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="/" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+          <a href="/en/" lang="en" hreflang="en" aria-current="page">EN</a>
+        </nav>
+      </div>
+      <h1>Macao's 2027 Advertising Law: The Complete Guide</h1>
+      <p class="lede">From traditional shopfront signs to online live-stream marketing, from mandatory civil liability insurance to a "warn first, penalise later" enforcement approach — a practical map of the compliance boundaries, calculation standards and transitional procedures for all advertising activities in Macao before the new regime takes effect on 1 January 2027.</p>
+      <p class="title-note">Unofficial English translation for reference only. Only the Chinese and Portuguese texts published in the Official Gazette of the Macao SAR are authentic.</p>
+      <div class="meta-strip">
+        <div class="meta-item"><span>Law promulgated:</span><strong>11 May 2026</strong></div>
+        <div class="meta-item"><span>Implementing rules:</span><strong>30 November 2026</strong></div>
+        <div class="meta-item"><span>Full entry into force:</span><strong>1 January 2027</strong></div>
+        <div class="meta-item"><span>Transition status:</span><strong id="countdown-badge">15 days until entry into force</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-grid">
+    <aside class="toc-rail" aria-label="Section navigation">
+      <nav class="toc-box">
+        <p class="toc-heading">Contents</p>
+        <ul class="toc-list">
+          <li><a href="#sec-overview" class="toc-link is-active">Overview of Key Changes</a></li>
+          <li><a href="#sec-subjects" class="toc-link">1. Six Parties &amp; Digital Duties</a></li>
+          <li><a href="#sec-sectors" class="toc-link">2. Content Red Lines &amp; Seven Sectors</a></li>
+          <li><a href="#sec-signage" class="toc-link">3. Signage Tiers &amp; Insurance Calculator</a></li>
+          <li><a href="#sec-enforcement" class="toc-link">4. Supervision &amp; Penalties</a></li>
+          <li><a href="#sec-transition" class="toc-link">5. Transition &amp; Self-Check List</a></li>
+        </ul>
+      </nav>
+
+      <div class="toc-box">
+        <p class="toc-heading">Compliance Self-Check Progress</p>
+        <div class="toc-progress-bar" aria-hidden="true">
+          <div class="toc-progress-fill" id="aside-progress-fill"></div>
+        </div>
+        <p class="toc-progress-text" id="aside-progress-text">0 / 10 completed</p>
+      </div>
+
+      <div class="toc-box">
+        <p class="toc-heading">Four Supervisory Authorities</p>
+        <p class="field-hint"><strong>Economic and Technological Development Bureau (DSEDT)</strong>: general advertising, vehicles, real estate, gaming and installation of advertising structures</p>
+        <p class="field-hint" style="margin-top: var(--space-xs);"><strong>Pharmaceutical Administration Bureau (ISAF)</strong>: medical devices, health products, infant formula and medicines</p>
+        <p class="field-hint" style="margin-top: var(--space-xs);"><strong>Health Bureau (SS)</strong>: alcoholic beverage advertising</p>
+        <p class="field-hint" style="margin-top: var(--space-xs);"><strong>Public Security Police Force (CPSP)</strong>: weapons and related items</p>
+      </div>
+    </aside>
+
+    <main class="editorial-main">
+      <!-- Overview -->
+      <section id="sec-overview" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">Legislative Background &amp; System Overhaul</span>
+          <h2>Replacing a law in force for nearly 38 years, bringing digital marketing and physical safety under one framework</h2>
+        </div>
+
+        <p class="prose-lead">Since Law No. 7/89/M (Advertising Activities) was enacted in 1989, commercial promotion in Macao has expanded from street light boxes to social media, algorithm-driven pop-ups and cross-border live-stream selling. Law No. 7/2026 (Advertising Law), together with Administrative Regulation No. 36/2026 (Implementing Rules of the Advertising Law), will take effect simultaneously on 1 January 2027. On the one hand, approval of outdoor signage is transferred from the Municipal Affairs Bureau (IAM) to the Economic and Technological Development Bureau (DSEDT) and handled through a unified electronic platform; on the other hand, the legal responsibilities of endorsers, live streamers and internet platforms are clarified.</p>
+
+        <div class="figure-grid">
+          <div class="figure-card">
+            <span class="figure-label">Legal span</span>
+            <span class="figure-value">1989 → 2027</span>
+            <span class="figure-delta">Repeals Law No. 7/89/M and the relevant provisions of the General Regulation on Public Places</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">Minimum civil liability cover</span>
+            <span class="figure-value">300k / 700k</span>
+            <span class="figure-delta">MOP per incident (tiered by installation height and area)</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">Maximum administrative fine</span>
+            <span class="figure-value">MOP 100,000</span>
+            <span class="figure-delta">Cap for serious infringements; minimum and maximum halved for negligence</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">Prior notification for specific products</span>
+            <span class="figure-value">≥ 5 working days</span>
+            <span class="figure-delta figure-delta--positive">Medical devices, health products and infant formula must be notified to ISAF in advance</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: 6 Subjects -->
+      <section id="sec-subjects" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">Chapter I &amp; Chapter III, Section 1 · Arts. 3, 11–13, 40–41</span>
+          <h2>From behind-the-scenes funders to on-camera sellers: six types of parties, each with its own red lines</h2>
+        </div>
+
+        <p class="prose">Article 2 of the new law provides that any commercial promotion of goods or services disseminated in the Macao SAR through any tangible or intangible medium (including newspapers, electronic screens, websites, apps and social media) is subject to this law. Article 3 further defines six types of participating parties. Where advertisers, advertising operators and advertising disseminators unlawfully disseminate advertising that causes damage to third parties, they bear <strong>joint and several civil liability</strong> (Art. 40) unless they prove they were not at fault. Select a party below to view its specific statutory obligations and penalties.</p>
+
+        <div class="explorer-shell" id="role-explorer">
+          <div class="explorer-menu" role="tablist" aria-label="Select an advertising party">
+            <button type="button" role="tab" aria-selected="true" class="btn btn-choice is-selected" data-role="advertiser" onclick="selectRole('advertiser')">Advertiser (Anunciante)</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="operator" onclick="selectRole('operator')">Advertising Operator (Operador)</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="divulgador" onclick="selectRole('divulgador')">Advertising Disseminator (Divulgador)</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="ambassador" onclick="selectRole('ambassador')">Advertising Endorser (Embaixador)</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="livestream" onclick="selectRole('livestream')">Live-Stream Marketer (Live Streamer)</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="platform" onclick="selectRole('platform')">Internet Platform Operator or Manager</button>
+          </div>
+
+          <div class="detail-leaf card-wrapper" id="role-detail-panel" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: General Principles & 7 Sectors -->
+      <section id="sec-sectors" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">Chapter II &amp; Chapter III, Section 2 · Arts. 4–20, 59–62</span>
+          <h2>General principles and seven specific sectors: content boundaries that cannot be crossed and mandatory warnings</h2>
+        </div>
+
+        <p class="prose">Whatever the sector, all commercial advertising must satisfy the seven baseline principles of Chapter II: <strong>lawfulness</strong> (Art. 4); <strong>identifiability</strong> (Art. 5 — subliminal or hidden advertising is prohibited); <strong>truthfulness</strong> (Art. 6 — promotions must state the period, quantity limits, how to participate, surcharges and restrictive conditions; cited data must state its source, and supervisory authorities may require supporting evidence); the prohibition of <strong>misleading advertising</strong> (Art. 7 — advertising is unlawful if its overall impression misleads, even where the facts are accurate); compliance with the <strong>11 categories of prohibited content</strong> (Art. 8 — including use of another person's name or image without consent and harm to national dignity); <strong>protection of minors</strong> (Art. 9 — no urging minors to buy or to ask their parents to buy, and no depiction of dangerous situations that could be imitated); and the six cumulative requirements for <strong>comparative advertising</strong> (Art. 10).</p>
+
+        <div class="callout-leaf">
+          <p class="callout-title">Burden of proof (Art. 6(6), Art. 8(2), Art. 10(2))</p>
+          <p class="callout-text">Supervisory authorities may require advertisers, operators, disseminators, endorsers and live-stream marketers to submit, within a specified period, documents proving that the claims in an advertisement are true. Failure to do so in time creates a presumption that the facts concerned are inaccurate. Where a person's image or comparative advertising is involved, proof of the person's consent and objective comparative evidence must also be available.</p>
+        </div>
+
+        <div>
+          <h3>Select a product or service category to view its notification requirements, prohibitions and mandatory warnings</h3>
+          <div class="choice-row" style="margin-top: var(--space-sm);" role="tablist" aria-label="Select a specific sector">
+            <button type="button" role="tab" aria-selected="true" class="btn btn-choice is-selected" data-sector="alcohol" onclick="selectSector('alcohol')">Alcoholic Beverages</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="medical_device" onclick="selectSector('medical_device')">Medical Devices</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="supplement" onclick="selectSector('supplement')">Health Products &amp; Infant Formula</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="medicine" onclick="selectSector('medicine')">Medicines &amp; Trade Fairs</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="realestate" onclick="selectSector('realestate')">Real Estate</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="vehicle" onclick="selectSector('vehicle')">Vehicles</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="gaming_arms" onclick="selectSector('gaming_arms')">Gaming &amp; Weapons</button>
+          </div>
+        </div>
+
+        <div class="detail-leaf card-wrapper" id="sector-detail-panel" aria-live="polite">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Section 3: Signage Tiers & Insurance Calculator -->
+      <section id="sec-signage" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">Chapter IV · Arts. 21–36 and Arts. 3–20 of the Implementing Rules</span>
+          <h2>Shop signs are advertising structures too: installation tiers, licensing and registration, and a mandatory insurance calculator</h2>
+        </div>
+
+        <p class="prose">Article 21(1) expressly provides that even a shop sign showing only a business name, establishment name, trade name, logo or trademark, or simply referring to the nature of the business, is an "advertising structure". The new law divides installations into four tiers according to the mounting method, the vertical distance between the highest point and the road, and the display area, linking them to the works procedures of the Public Works Bureau (DSSCU) and to DSEDT's "licence" or "registration" system. In addition, Article 58 amends Article 35 of the Cultural Heritage Protection Law: <strong>indoor advertising</strong> within buffer zones, and advertising not located on published streets of characteristic appearance or on plots immediately adjacent to classified immovable property, will be exempt from prior assessment and binding opinion by the Cultural Affairs Bureau (IC).</p>
+
+        <div class="calc-grid" id="signage-calculator">
+          <div class="calc-inputs">
+            <div class="field-group">
+              <span class="field-label">Quick-load common business scenarios</span>
+              <div class="preset-row">
+                <button type="button" class="preset-btn" onclick="applySignagePreset('shop')">Corner shop wall sign (2.5㎡ / 4m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('mini')">Small doorway light box (0.8㎡ / 3m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('tower')">Building façade mega-screen (18㎡ / 25m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('heritage')">Projecting sign on heritage street (1.5㎡ / 6m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('projection')">Festive façade projection (2 months)</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calc-mount-type">Mounting method</label>
+              <select id="calc-mount-type" class="charter-select" onchange="updateSignageCalc()">
+                <option value="wall">Wall-mounted structure (flat against the wall)</option>
+                <option value="suspended">Projecting structure (hanging or projecting from the façade)</option>
+                <option value="projection">Advertising projected by projection equipment</option>
+              </select>
+            </div>
+
+            <div class="field-group" id="calc-height-group">
+              <label class="field-label" for="calc-height-num">Vertical distance from highest point to road (m)</label>
+              <p class="field-hint">Key thresholds: below 9 m, 9 to 20.5 m, above 20.5 m</p>
+              <div class="slider-pair">
+                <input type="range" id="calc-height-slider" class="charter-range" min="1" max="35" step="0.5" value="4" oninput="syncHeightFromSlider(this.value)">
+                <input type="number" id="calc-height-num" class="charter-number" min="0.5" max="100" step="0.5" value="4" oninput="syncHeightFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group" id="calc-area-group">
+              <label class="field-label" for="calc-area-num">Display area (m²)</label>
+              <p class="field-hint" id="calc-area-hint">Wall-mounted thresholds: 1 ㎡, 5 ㎡, 15 ㎡</p>
+              <div class="slider-pair">
+                <input type="range" id="calc-area-slider" class="charter-range" min="0.2" max="30" step="0.1" value="2.5" oninput="syncAreaFromSlider(this.value)">
+                <input type="number" id="calc-area-num" class="charter-number" min="0.1" max="200" step="0.1" value="2.5" oninput="syncAreaFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">Cultural heritage protection check</span>
+              <label class="checkbox-row" for="calc-heritage">
+                <input type="checkbox" id="calc-heritage" onchange="updateSignageCalc()">
+                <span>Outdoor advertising on classified immovable property or buildings of architectural value, or on streets of characteristic appearance / immediately adjacent plots within a buffer zone (a binding opinion from the Cultural Affairs Bureau is legally required first)</span>
+              </label>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calc-duration">Insurance period (for calculating the short-term premium cap)</label>
+              <select id="calc-duration" class="charter-select" onchange="updateSignageCalc()">
+                <option value="0.2">Short-term: 1 month or less (20% of annual premium)</option>
+                <option value="0.4">Short-term: over 1 month up to 3 months (40% of annual premium)</option>
+                <option value="0.6">Short-term: over 3 months up to 5 months (60% of annual premium)</option>
+                <option value="0.8">Short-term: over 5 months up to 8 months (80% of annual premium)</option>
+                <option value="1" selected>Long-term / annual: over 8 months up to 1 year (100% of annual premium)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="detail-leaf card-wrapper" id="calc-result-panel" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-top: var(--space-md);">
+          <table class="charter-table">
+            <thead>
+              <tr>
+                <th>Installation tier &amp; type</th>
+                <th>Height &amp; area criteria</th>
+                <th>Public Works Bureau (DSSCU)</th>
+                <th>DSEDT</th>
+                <th class="num">Minimum cover (per incident)</th>
+                <th class="num">Annual premium cap</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Tier 1 (large / high-level)</strong></td>
+                <td>Height &gt; 20.5m; or wall-mounted &gt; 15㎡; or projecting &gt; 5㎡</td>
+                <td>Works licence required</td>
+                <td>Licence application (20 days to rectify · 3-day decision)</td>
+                <td class="num">MOP 700,000</td>
+                <td class="num">MOP 2,000</td>
+              </tr>
+              <tr>
+                <td><strong>Tier 2 (mid-to-high level)</strong></td>
+                <td>Height 9m–20.5m, and wall-mounted 5–15㎡ or projecting 2–5㎡</td>
+                <td>Prior notice + registered civil engineer's statement of responsibility</td>
+                <td>Registration 3 working days before installation (licence instead if heritage applies)</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+              <tr>
+                <td><strong>Tier 3 (standard prior notice)</strong></td>
+                <td>Height 9m–20.5m (wall-mounted &lt; 5㎡ / projecting &lt; 2㎡); or &lt; 9m (wall-mounted 5–15㎡ / projecting 2–5㎡)</td>
+                <td>Prior notice (Art. 28 of Administrative Regulation No. 38/2022)</td>
+                <td>Registration 3 working days before installation (licence instead if heritage applies)</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+              <tr>
+                <td><strong>Tier 3 (simplified referral)</strong></td>
+                <td>Height &lt; 9m, and wall-mounted &gt; 1 to &lt; 5㎡ or projecting &gt; 1 to &lt; 2㎡</td>
+                <td>Prior notice deemed given once documents are submitted to DSEDT, which forwards them for filing</td>
+                <td>Registration 3 working days before installation (licence instead if heritage applies)</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+              <tr>
+                <td><strong>Tier 4 (fully exempt)</strong></td>
+                <td>Height &lt; 9m, and area ≤ 1㎡ (wall-mounted or projecting)</td>
+                <td>Exempt from works licence and prior notice</td>
+                <td>No registration or licence (except a licence is still required where a Cultural Affairs Bureau opinion is needed)</td>
+                <td class="num">Not mandatory</td>
+                <td class="num">—</td>
+              </tr>
+              <tr>
+                <td><strong>Projection advertising (special category)</strong></td>
+                <td>Images projected by projection equipment (Art. 29(2))</td>
+                <td>Works licence not applicable</td>
+                <td>Registration 3 working days before installation</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-leaf">
+          <p class="callout-title">Safety maintenance, insurance cover and ex officio removal (Arts. 26, 31, 35, 36 and Arts. 9–11 of the Implementing Rules)</p>
+          <p class="callout-text">Licence or registration holders must keep advertising structures clean, tidy and safe, and must temporarily remove or secure them before severe weather such as tropical cyclones and rainstorms. Where a structure is installed without a licence or registration, or poses an immediate danger to public safety, DSEDT may remove it ex officio and recover the costs through tax enforcement proceedings. If a business is refused cover by at least three insurers, it may apply to the Monetary Authority of Macao (AMCM) to set special conditions and designate an insurer (with no intermediary commission).</p>
+        </div>
+      </section>
+
+      <!-- Section 4: Enforcement, Penalties & Advertência -->
+      <section id="sec-enforcement" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">Chapter V · Arts. 37–52</span>
+          <h2>Enforcement flexibility and penalty structure: "warn first, penalise later" and a comparison of three fine bands</h2>
+        </div>
+
+        <p class="prose">While strengthening enforcement tools (precautionary measures under Art. 39 of up to six months, extendable by a further six months; ancillary penalties under Art. 42 including suspension of business for one to twelve months and publication of the penalty decision in Chinese- and Portuguese-language newspapers at the offender's expense), the new law introduces a pragmatic <strong>warning (advertência) system</strong> in Art. 50: for infringements of specified provisions that can be rectified, have not caused serious harm to the public interest or consumers, and where the offender has not been penalised or had a case closed with a warning for the same infringement within the past year, the supervisory authority may first issue a warning with a deadline for rectification. If rectified on time, the case is closed with no fine.</p>
+
+        <div class="chart-panel">
+          <div class="chart-header">
+            <div>
+              <h3 style="margin: 0;">Administrative fine ranges compared (Macao Patacas, MOP)</h3>
+              <p class="field-hint" id="penalty-mode-desc">Shows the statutory fine ranges for standard intentional infringements under Art. 41 (bars represent the minimum-to-maximum range)</p>
+            </div>
+            <div class="choice-row" role="group" aria-label="Switch fine adjustment scenario">
+              <button type="button" class="btn btn-choice is-selected" data-pmode="standard" onclick="setPenaltyMode('standard')">Standard (intentional)</button>
+              <button type="button" class="btn btn-choice" data-pmode="negligence" onclick="setPenaltyMode('negligence')">Negligence (limits halved)</button>
+              <button type="button" class="btn btn-choice" data-pmode="recidivism" onclick="setPenaltyMode('recidivism')">Recidivism (minimum +1/4)</button>
+            </div>
+          </div>
+
+          <div class="chart-box">
+            <canvas id="penalty-chart" aria-label="Horizontal bar chart of minimum and maximum fines by infringement type"></canvas>
+          </div>
+        </div>
+
+        <div class="rule-columns">
+          <div class="detail-leaf">
+            <p class="rule-group-title">Infringements eligible for the Art. 50 "warn first, penalise later" mechanism</p>
+            <ul class="clean-list">
+              <li>Art. 6(1) and (3)–(5) (general truthfulness, promotional terms, data sources)</li>
+              <li>Art. 7(1) (misleading advertising) and Art. 10(1) (comparative advertising requirements)</li>
+              <li>Art. 9(1) and (3) (protection of minors and limits on their participation)</li>
+              <li>Art. 11 (endorsers), Art. 12 (internet platforms), Art. 13(2) (live-streaming restrictions on medical professionals)</li>
+              <li>Arts. 15–17 (medical devices, health products / infant formula, vehicle advertising)</li>
+              <li>Art. 18(2)–(4) (mandatory real-estate information and accurate location images)</li>
+            </ul>
+          </div>
+
+          <div class="detail-leaf">
+            <p class="rule-group-title">Core provisions not eligible for a warning (proceed directly to prosecution)</p>
+            <ul class="clean-list">
+              <li>Art. 4 (breach of public order or good morals)</li>
+              <li>Art. 5 (lack of identifiability or use of subliminal / hidden techniques)</li>
+              <li>Art. 8(1) (11 categories of prohibited content, incl. national security, discrimination, unauthorised use of images)</li>
+              <li>Art. 14 (alcoholic beverage advertising bans and missing trilingual warnings)</li>
+              <li>Art. 19(1) (unlawful gaming advertising) and Art. 20 (unlicensed weapons advertising)</li>
+              <li>Arts. 24, 26, 29, 31 (signs installed without licence / registration and breaches of safety duties)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Transition & Compliance Checklist -->
+      <section id="sec-transition" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">Chapter VI · Art. 53 and Art. 24 of the Implementing Rules</span>
+          <h2>Transition timeline for 1 January 2027 and a self-check list for businesses</h2>
+        </div>
+
+        <p class="prose">Licences and insurance policies lawfully obtained before the new law takes effect benefit from a smooth transition mechanism. However, refunds of security deposits are subject to a two-year deadline, and businesses should complete a review of promotional materials, live-stream collaboration agreements and signage insurance policies by late December.</p>
+
+        <div class="table-wrap">
+          <table class="charter-table">
+            <thead>
+              <tr>
+                <th>Transitional matter</th>
+                <th>Legal treatment</th>
+                <th>Responsible authority &amp; deadline</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Old advertising licences still valid on 31 December 2026</strong></td>
+                <td>Deemed to be licences or registrations obtained under the new law, with <strong>no need</strong> to submit a works licence, prior notice or civil engineer's statement of responsibility; where the item is exempt under the new law, the old licence lapses.</td>
+                <td>Files transferred from IAM to DSEDT (Art. 53(2)–(3))</td>
+              </tr>
+              <tr>
+                <td><strong>Installation applications pending on the effective date</strong></td>
+                <td>Numbered and initialled by IAM, then transferred to DSEDT to continue the licence or registration procedure under the new law; applications not requiring a licence or registration are closed.</td>
+                <td>IAM → DSEDT (Art. 53(4))</td>
+              </tr>
+              <tr>
+                <td><strong>Penalty and removal proceedings pending on the effective date</strong></td>
+                <td>Law No. 7/89/M and the General Regulation on Public Places continue to apply; IAM decides and enforces.</td>
+                <td>Transferred to DSEDT within <strong>10 working days</strong> after closure and enforcement (Art. 53(5)–(6))</td>
+              </tr>
+              <tr>
+                <td><strong>Refund of deposits under old advertising licences</strong></td>
+                <td>The original licence holder may apply for a refund; sums not claimed in time revert to IAM.</td>
+                <td>Apply to IAM <strong>within 2 years</strong> of the effective date (Art. 53(7))</td>
+              </tr>
+              <tr>
+                <td><strong>Existing civil liability insurance already purchased</strong></td>
+                <td>Policies concluded under Ordinance No. 168/96/M remain valid and governed by the old ordinance until expiry; on renewal, the new minimum cover (300k / 700k) applies.</td>
+                <td>Until expiry (Art. 24 of the Implementing Rules)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="checklist-card" id="compliance-checklist">
+          <div class="checklist-toolbar">
+            <div>
+              <h3 style="margin: 0;">2027 New Regime Compliance Self-Check List</h3>
+              <p class="field-hint" id="checklist-status-line">Ticked items are saved automatically; no items ticked yet. Please review each item according to your business needs.</p>
+            </div>
+            <div class="choice-row">
+              <button type="button" class="btn btn-primary" onclick="exportChecklist()">Export check record (.txt)</button>
+              <button type="button" class="btn btn-secondary" id="reset-checklist-btn" onclick="resetChecklist(this)">Reset list</button>
+            </div>
+          </div>
+
+          <div class="checklist-items" id="checklist-container">
+            <!-- Populated by JS -->
+          </div>
+          <p class="inline-status" id="checklist-feedback" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="source-footer">
+    <p style="margin: 0;">Sources: Macao SAR Law No. 7/2026 (Advertising Law) (Official Gazette of the Macao SAR, Series I, No. 19, 11 May 2026) and Administrative Regulation No. 36/2026 (Implementing Rules of the Advertising Law) (Official Gazette of the Macao SAR, Series I, No. 48, 30 November 2026). This interactive guide is provided for reference in studying the provisions and conducting practical compliance reviews only. For specific applications, please follow the DSEDT electronic platform and the technical guidelines published by each supervisory authority. This English version is an unofficial translation; in case of any discrepancy, the Chinese and Portuguese texts published in the Official Gazette prevail.</p>
+  </footer>
+
+  <api-shim></api-shim>
+  <script>
+    const ROLE_DATA = {
+      advertiser: {
+        name: `Advertiser (Anunciante)`,
+        article: `Art. 3(4), Art. 40, Art. 41(1)`,
+        tag: `Joint and several civil liability`,
+        tagClass: `stamp-tag--navy`,
+        fine: `MOP 2,000 – 100,000`,
+        obligations: [
+          `The entity that designs, produces and disseminates advertising, itself or through others, to promote its own goods or services.`,
+          `Bears the primary duty for the lawfulness, identifiability and truthfulness of advertising content (including promotional terms and sources of statistics).`,
+          `Bears the burden of proving the accuracy of facts and data stated in comparative advertising (Art. 10(2)).`,
+          `At the request of the supervisory authority, must provide evidence of truthfulness and proof of consent for the use of an interested party's image within the specified period.`
+        ],
+        risks: [
+          `General infringements (identifiability, truthfulness, endorsement rules, real estate / vehicle details): MOP 2,000 – 50,000.`,
+          `Moderate infringements (misleading content, minors, alcohol / medical devices / health products, gaming / weapons, insurance / installation duties): MOP 5,000 – 80,000.`,
+          `Serious infringements (breach of public order or good morals, 11 categories of prohibited content, installing advertising structures without a licence): MOP 20,000 – 100,000.`,
+          `Jointly and severally liable with operators and disseminators for damage caused to third parties by unlawful advertising (exempt if not at fault).`
+        ]
+      },
+      operator: {
+        name: `Advertising Operator (Operador de publicidade)`,
+        article: `Art. 3(5), Art. 40, Art. 41(2)`,
+        tag: `Joint and several civil liability`,
+        tagClass: `stamp-tag--navy`,
+        fine: `MOP 2,000 – 100,000`,
+        obligations: [
+          `A professional organisation or person engaged by an advertiser to provide advertising design, production and agency services.`,
+          `Must ensure content compliance at the design and production stage, avoiding subliminal or hidden techniques and unauthorised use of images or names.`,
+          `May act as the applicant or registering entity for advertising structure installations with DSEDT and purchase civil liability insurance (Arts. 25, 30).`,
+          `Must assist supervisory authorities by providing information and Chinese or Portuguese translations of advertising in non-official languages (registered trademarks / trade names excepted).`
+        ],
+        risks: [
+          `Fine bands are identical to those for advertisers (MOP 2,000–50,000 / 5,000–80,000 / 20,000–100,000).`,
+          `Jointly and severally civilly liable with advertisers and disseminators (Art. 40).`,
+          `In serious cases, an ancillary penalty of "prohibition from operating an advertising business or practising an advertising profession for 1 month to 1 year" may be imposed.`
+        ]
+      },
+      divulgador: {
+        name: `Advertising Disseminator (Divulgador de publicidade)`,
+        article: `Art. 3(6), Art. 40, Art. 41(3)`,
+        tag: `Joint and several civil liability`,
+        tagClass: `stamp-tag--navy`,
+        fine: `MOP 2,000 – 100,000`,
+        obligations: [
+          `The media outlet, channel or contractor that disseminates advertising for an advertiser or an advertising operator engaged by it.`,
+          `Must safeguard identifiability (Art. 5) and, at the request of the supervisory authority, provide translations of foreign-language advertising into an official language.`,
+          `Must verify prior licences or notification documents when disseminating special advertising such as alcohol, gaming or weapons, or when handling sign installations.`
+        ],
+        risks: [
+          `Breach of Art. 5 identifiability or failure to provide translations: MOP 2,000 – 50,000.`,
+          `Breach of duties on alcohol, gaming, weapons, insurance, unregistered installation or safety maintenance: MOP 5,000 – 80,000.`,
+          `Breach of Art. 4 lawfulness, Art. 8 prohibited advertising or Art. 24 unlicensed installation: MOP 20,000 – 100,000.`,
+          `Jointly and severally civilly liable with advertisers and operators for damage caused to third parties by unlawful advertising.`
+        ]
+      },
+      ambassador: {
+        name: `Advertising Endorser (Embaixador publicitário)`,
+        article: `Art. 3(7), Art. 11, Art. 41(4)`,
+        tag: `"Use before you endorse"`,
+        tagClass: `stamp-tag--warning`,
+        fine: `MOP 2,000 – 50,000`,
+        obligations: [
+          `Recommends or vouches for goods or services in their own name or image; endorsements must be based on facts and verifiable grounds (Art. 11(1)).`,
+          `"Use before you endorse" principle: an endorser must have used the goods or services; where they cannot or should not use them owing to gender, physical condition or product characteristics, they may only quote the experiences, evaluations or statements of people who have used them.`,
+          `Where an endorser lacks the professional knowledge, qualifications or certification required for the product, they may only quote information or statements from qualified professional entities.`,
+          `Minors may act as endorsers only where this does not harm their physical or mental health, safety or image (Art. 9(3)).`
+        ],
+        risks: [
+          `Medical institutions and medical professionals are absolutely prohibited from endorsing medical services, medicines, medical devices, health products or infant formula (Art. 11(2)).`,
+          `Breach of the relevant content rules or endorsement duties may result in a fine of MOP 2,000 – 50,000 for individuals or organisations, without prejudice to other legal liability.`
+        ]
+      },
+      livestream: {
+        name: `Live-Stream Marketer (Profissional de live streaming marketing)`,
+        article: `Art. 3(8), Art. 13, Art. 41(5)`,
+        tag: `Dedicated live-streaming provision`,
+        tagClass: `stamp-tag--warning`,
+        fine: `MOP 2,000 – 50,000`,
+        obligations: [
+          `An entity that promotes goods or services through online live streaming in its own name or on behalf of a principal.`,
+          `Live-stream selling is governed by the Advertising Law throughout, and must comply with the rules on identifiability, truthfulness (including promotional quantity limits, surcharges and restrictive conditions), protection of minors and comparative advertising.`,
+          `Must cooperate with inspections by the supervisory authority and submit, within the specified period, information proving that statements made during the live stream are true (Art. 6(6)).`
+        ],
+        risks: [
+          `Medical professionals are prohibited from promoting medical services, medicines, medical devices, health products or infant formula as live-stream marketers (Art. 13(2)).`,
+          `Unlawful promotion of alcohol, gaming or weapons, misleading statements, or breach of the medical prohibition: fine of MOP 2,000 – 50,000, and a possible ban from participating in advertising activities for 1 month to 1 year.`
+        ]
+      },
+      platform: {
+        name: `Internet Platform Operator or Manager`,
+        article: `Art. 3(3), Art. 12, Art. 41(6)`,
+        tag: `Instant-close pop-ups + reporting duty`,
+        tagClass: `stamp-tag--positive`,
+        fine: `MOP 2,000 – 50,000`,
+        obligations: [
+          `Must ensure users' normal use of internet platforms in Macao and must not use advertising to interfere with normal browsing (Art. 12(1)).`,
+          `"One-click close" duty: advertisements that pop up automatically or overlay browsing content must be capable of being closed, interrupted or paused immediately — in particular, without having to wait for a countdown to finish (Art. 12(2)).`,
+          `On becoming aware that the platform is being used to disseminate unlawful advertising, must restrict or suspend its further dissemination and report it to the supervisory authority (Art. 12(3)).`
+        ],
+        risks: [
+          `Breach of any duty under Art. 12: fine of MOP 2,000 – 50,000 for the platform operator or manager.`,
+          `The Art. 50 "warning" mechanism applies: for rectifiable, minor cases, the supervisory authority may first issue a warning with a deadline for improvement.`
+        ]
+      }
+    };
+
+    const SECTOR_DATA = {
+      alcohol: {
+        name: `Alcoholic Beverage Advertising`,
+        article: `Art. 14 (also repeals Art. 27 of Law No. 6/2023)`,
+        authority: `Health Bureau (Serviços de Saúde)`,
+        procedure: `No prior notification, but trilingual warnings are mandatory`,
+        tagClass: `stamp-tag--error`,
+        rules: [
+          `Promoting or disseminating advertising or registered trademarks is strictly prohibited in educational establishments and in venues for cultural, sports, recreational or similar activities in which minors participate (Art. 14(3)).`,
+          `Seven prohibited areas: must not target minors or induce them to drink; must not encourage excessive drinking; must not disparage non-drinkers; must not suggest that drinking symbolises success, social achievement or special abilities; must not suggest therapeutic, stimulating or sedative effects; must not create a positive association with health or driving; must not portray alcohol content positively.`
+        ],
+        exceptions: [
+          `The trilingual warnings apply only to advertising for beverages with an alcohol content above 1.2% (Art. 14(2)).`,
+          `Offenders may be fined MOP 5,000 – 80,000 (advertisers / operators / disseminators) or MOP 2,000 – 50,000 (endorsers / live streamers), and the Art. 50 warning mechanism does not apply.`
+        ],
+        warningBox: `過量飲酒危害健康 / CONSUMIR BEBIDAS ALCOÓLICAS EM EXCESSO PREJUDICA A SAÚDE / EXCESSIVE DRINKING OF ALCOHOLIC BEVERAGES IS HARMFUL TO HEALTH\n禁止向未滿十八歲人士銷售或提供酒精飲料 / A VENDA OU DISPONIBILIZAÇÃO DE BEBIDAS ALCOÓLICAS A MENORES DE 18 ANOS É PROIBIDA / THE SALE OR SUPPLY OF ALCOHOLIC BEVERAGES TO ANYONE UNDER THE AGE OF 18 IS PROHIBITED`
+      },
+      medical_device: {
+        name: `Medical Device Advertising`,
+        article: `Art. 15; Arts. 21–23 of the Implementing Rules`,
+        authority: `Pharmaceutical Administration Bureau (ISAF)`,
+        procedure: `Notify ISAF at least 5 working days before dissemination`,
+        tagClass: `stamp-tag--warning`,
+        rules: [
+          `The prior notification must be accompanied by the dedicated form, identity documents of the party, a specimen of the advertisement, the product packaging / label / instructions, and electronic audio or video files with a transcript (Art. 22 of the Implementing Rules).`,
+          `ISAF offers a "pre-consultation service" before notification and, on receipt of the documents, issues a receipt stating the date and reference number.`,
+          `No guarantees of efficacy or safety; no claims or suggestions that the product is necessary to safeguard health; no endorsement or live-stream promotion by medical institutions / professionals.`
+        ],
+        exceptions: [
+          `Comparisons with medicines are prohibited, except where "the advertising is directed at practising medical professionals" (Art. 15(2)(3)).`,
+          `Breaches of Art. 15 are subject to the Art. 50 warning mechanism (a first rectifiable infringement may receive a warning first).`
+        ],
+        warningBox: null
+      },
+      supplement: {
+        name: `Health Product and Infant Formula Advertising`,
+        article: `Art. 3(9), Art. 16; Arts. 21–23 of the Implementing Rules`,
+        authority: `Pharmaceutical Administration Bureau (ISAF)`,
+        procedure: `Notify ISAF at least 5 working days before dissemination`,
+        tagClass: `stamp-tag--warning`,
+        rules: [
+          `A "health product" is defined as a preparation suitable for specific groups of people that helps regulate bodily functions or benefits health, and is not intended to treat or prevent disease.`,
+          `Advertising for both health products and infant formula must be notified to ISAF at least 5 working days in advance, with packaging labels, audio-visual materials and transcripts.`,
+          `Health product advertising must not: guarantee efficacy or safety; refer to disease prevention or treatment functions; claim or suggest that the product is necessary to safeguard health; or compare the product with medicines.`,
+          `Medical institutions and medical professionals are prohibited from endorsing, or promoting as live-stream marketers, health products or infant formula.`
+        ],
+        exceptions: [
+          `The Art. 50 warning mechanism applies, and a pre-consultation may be requested from ISAF before notification.`
+        ],
+        warningBox: `Mandatory statement for health product advertising:\n「本產品不能代替藥物」 (Portuguese: «Este produto não substitui medicamentos»; English for reference: "This product is not a substitute for medicines")`
+      },
+      medicine: {
+        name: `New Rules on Medicine Advertising and Trade Fairs`,
+        article: `Arts. 59–62 (amending Law No. 11/2021 and Decree-Laws No. 58/90/M and 30/95/M)`,
+        authority: `Pharmaceutical Administration Bureau (ISAF)`,
+        procedure: `Prior licence for general medicine advertising (valid for 5 years); notify at least 5 working days before trade-fair activities`,
+        tagClass: `stamp-tag--navy`,
+        rules: [
+          `Medicine advertising requires the prior licence of the Director of ISAF (valid for 5 years), and must include advice to read the outer packaging / package leaflet and consult a doctor, as well as the advertisement's validity period and licence number.`,
+          `The general provisions of the Advertising Law also apply to medicine advertising, with the necessary adaptations (Art. 16 of Decree-Law No. 30/95/M).`,
+          `A new Art. 12-A "warning" mechanism is added to Decree-Law No. 30/95/M at the same time.`
+        ],
+        exceptions: [
+          `Exception for trade fairs / exhibitions / academic conferences: promoting medicines within the venue during the event only requires notification to ISAF at least 5 working days in advance.`,
+          `Non-prescription external-use proprietary Chinese medicines or Western medicines manufactured in Macao or the Guangdong-Macao In-Depth Cooperation Zone in Hengqin: Macao registration holders may promote and sell them to the public during and at the venue of trade fairs / exhibitions even without a Chinese medicine pharmacy licence (notification to ISAF at least 5 working days in advance required).`
+        ],
+        warningBox: null
+      },
+      realestate: {
+        name: `Real Estate Advertising`,
+        article: `Art. 18`,
+        authority: `Economic and Technological Development Bureau (DSEDT)`,
+        procedure: `No prior notification, but statutory disclosures are mandatory`,
+        tagClass: `stamp-tag--navy`,
+        rules: [
+          `Covers residential, industrial, commercial, service, office, hotel and buildings under construction (off-plan), including individual units and parking spaces.`,
+          `Sale of real estate in Macao: must state the name of the property (if any); where promoted by a real estate agent or broker, the agent's name and licence number must be stated.`,
+          `Sale of real estate outside Macao: in addition to the above, must also state the delivery date and terms of sale, use, property identification details, any sales permit number and the name of the construction company.`,
+          `Pictures and drawings shown in the advertisement must accurately reflect the property's location; misleading visual effects are prohibited.`
+        ],
+        exceptions: [
+          `Breach of Art. 18(2)–(4): fine of MOP 2,000 – 50,000 for advertisers / operators, and the Art. 50 "warn first" mechanism applies.`
+        ],
+        warningBox: null
+      },
+      vehicle: {
+        name: `Vehicle Advertising`,
+        article: `Art. 3(10), Art. 17`,
+        authority: `Economic and Technological Development Bureau (DSEDT)`,
+        procedure: `Must comply with Law No. 3/2007 (Road Traffic Law)`,
+        tagClass: `stamp-tag--navy`,
+        rules: [
+          `Must not depict vehicle use that may endanger the personal safety of drivers or third parties, or that encourages actual harm to the environment.`,
+          `Must not depict driving that breaches the Road Traffic Law, in particular speeding, dangerous manoeuvres, failure to use safety equipment, disregard of traffic signals or disregard of pedestrians.`
+        ],
+        exceptions: [
+          `Breach of Art. 17: fine of MOP 2,000 – 50,000 for advertisers / operators, and the Art. 50 "warning" mechanism applies.`
+        ],
+        warningBox: null
+      },
+      gaming_arms: {
+        name: `Gaming and Weapons Advertising`,
+        article: `Art. 19 (gaming), Art. 20 (weapons and related items)`,
+        authority: `DSEDT (gaming, after consulting DICJ) / Public Security Police Force (weapons)`,
+        procedure: `Gaming advertising banned in principle (only 3 exceptions); weapons require CPSP licence`,
+        tagClass: `stamp-tag--error`,
+        rules: [
+          `Gaming advertising is in principle prohibited in any form, with exceptions limited to: (1) concessionaires in the gaming venues they operate and on approved official websites; (2) games-of-chance concessionaires within the games-of-chance areas of casinos; (3) conferences and exhibitions relating to gaming machines, equipment and systems.`,
+          `Advertising of weapons and related items requires a licence from the Public Security Police Force (CPSP) and may only take place at licensed trade fairs / similar events or at shooting sports competition venues.`
+        ],
+        exceptions: [
+          `Breach of the gaming or weapons advertising rules: fine of MOP 5,000 – 80,000 for advertisers, operators and disseminators, and MOP 2,000 – 50,000 for endorsers and live streamers; the Art. 50 warning mechanism does not apply.`
+        ],
+        warningBox: null
+      }
+    };
+
+    const CHECKLIST_ITEMS = [
+      {
+        id: `chk_1`,
+        tag: `Digital & content`,
+        title: `Review the "identifiability" of all online articles, native ads and short videos`,
+        desc: `Ensure all commercial promotions are clearly labelled as advertising, and remove hidden or subliminal promotion techniques (Art. 5).`
+      },
+      {
+        id: `chk_2`,
+        tag: `Promotions & data`,
+        title: `Complete promotional terms and sources of statistics`,
+        desc: `Promotional copy must state the period, quantity limits, how to participate, any necessary surcharges and restrictive conditions; cited research or statistics must state their source, with supporting evidence ready (Art. 6).`
+      },
+      {
+        id: `chk_3`,
+        tag: `Endorsers & live streams`,
+        title: `Verify KOL endorsers and live streamers meet "use before you endorse" and the medical ban`,
+        desc: `Keep records showing endorsers have used the product; ensure medical institutions and professionals are not involved in endorsing or live-streaming medical services, medicines, medical devices, health products or infant formula (Arts. 11, 13).`
+      },
+      {
+        id: `chk_4`,
+        tag: `Internet platforms`,
+        title: `Make website and app pop-up ads "closable without a countdown"`,
+        desc: `Ensure all automatic pop-up or overlay ads on Macao platforms can be closed, interrupted or paused immediately, and set up a takedown and reporting process for unlawful ads (Art. 12).`
+      },
+      {
+        id: `chk_5`,
+        tag: `Alcohol & health`,
+        title: `Add trilingual warnings for alcoholic beverages (>1.2%); add "not a substitute for medicines" for health products`,
+        desc: `Also check that advertising for medical devices, health products and infant formula allows for notification to ISAF at least 5 working days before dissemination (Arts. 14–16).`
+      },
+      {
+        id: `chk_6`,
+        tag: `Real estate & special`,
+        title: `Add agent licence numbers and required details for overseas properties to real estate ads`,
+        desc: `Verify the fields and location images in sales ads for Macao and overseas properties; check whether any gaming or weapons promotion falls within the statutory exception venues (Arts. 18–20).`
+      },
+      {
+        id: `chk_7`,
+        tag: `Physical signage`,
+        title: `Measure the vertical distance to the road and display area of existing and planned signs`,
+        desc: `Include signs showing only a shop name / trademark; determine which Tier 1–4 procedure applies and whether the sign is outdoors in a heritage area (Arts. 21, 23–29).`
+      },
+      {
+        id: `chk_8`,
+        tag: `Insurance transition`,
+        title: `Check the cover and renewal arrangements of advertising structure liability policies`,
+        desc: `Old policies remain valid until expiry; new applications, registrations or renewals must meet the minimum cover of MOP 300,000 or 700,000 per incident (Arts. 7, 24 of the Implementing Rules).`
+      },
+      {
+        id: `chk_9`,
+        tag: `Electronic platform`,
+        title: `Prepare commercial registration, design drafts and site photos for the DSEDT electronic platform`,
+        desc: `Have the applicant's / agent's identity documents, draft advertisement specimens and photos of the installation site ready in advance (Arts. 2, 12, 16 of the Implementing Rules).`
+      },
+      {
+        id: `chk_10`,
+        tag: `Old licence transition`,
+        title: `Review old licences valid on 31 December 2026 and plan deposit refunds`,
+        desc: `Deposits under old licences must be claimed from IAM within two years from 1 January 2027 to avoid forfeiture (Art. 53(7)).`
+      }
+    ];
+
+    let appState = {
+      selectedRole: `advertiser`,
+      selectedSector: `alcohol`,
+      penaltyMode: `standard`,
+      checkedIds: []
+    };
+
+    let penaltyChartInstance = null;
+
+    function formatCurrency(val) {
+      return `MOP ${Number(val).toLocaleString(`en-US`)}`;
+    }
+
+    function selectRole(roleKey) {
+      if (!ROLE_DATA[roleKey]) return;
+      appState.selectedRole = roleKey;
+
+      const btns = document.querySelectorAll(`[data-role]`);
+      btns.forEach((btn) => {
+        const active = btn.dataset.role === roleKey;
+        btn.classList.toggle(`is-selected`, active);
+        btn.setAttribute(`aria-selected`, active ? `true` : `false`);
+      });
+
+      const data = ROLE_DATA[roleKey];
+      const panel = document.getElementById(`role-detail-panel`);
+      if (panel) {
+        const obligationsHtml = data.obligations.map((item) => `<li>${item}</li>`).join(``);
+        const risksHtml = data.risks.map((item) => `<li>${item}</li>`).join(``);
+        panel.innerHTML = `
+          <div class="detail-header">
+            <div>
+              <h3 class="detail-title">${data.name}</h3>
+              <p class="detail-subtitle">Legal basis: ${data.article}</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-xs); align-items: center;">
+              <span class="stamp-tag ${data.tagClass}">${data.tag}</span>
+              <span class="stamp-tag">Fine range: ${data.fine}</span>
+            </div>
+          </div>
+          <div class="rule-columns">
+            <div>
+              <p class="rule-group-title">Core statutory obligations</p>
+              <ul class="clean-list">${obligationsHtml}</ul>
+            </div>
+            <div>
+              <p class="rule-group-title">Penalties and legal liability</p>
+              <ul class="clean-list">${risksHtml}</ul>
+            </div>
+          </div>
+        `;
+      }
+      persistState();
+    }
+
+    function selectSector(sectorKey) {
+      if (!SECTOR_DATA[sectorKey]) return;
+      appState.selectedSector = sectorKey;
+
+      const btns = document.querySelectorAll(`[data-sector]`);
+      btns.forEach((btn) => {
+        const active = btn.dataset.sector === sectorKey;
+        btn.classList.toggle(`is-selected`, active);
+        btn.setAttribute(`aria-selected`, active ? `true` : `false`);
+      });
+
+      const data = SECTOR_DATA[sectorKey];
+      const panel = document.getElementById(`sector-detail-panel`);
+      if (panel) {
+        const rulesHtml = data.rules.map((item) => `<li>${item}</li>`).join(``);
+        const exceptionsHtml = data.exceptions.map((item) => `<li>${item}</li>`).join(``);
+        const warningHtml = data.warningBox
+          ? `<div class="callout-leaf callout-leaf--error">
+               <p class="callout-title">Statutory mandatory warning (must be clearly displayed)</p>
+               <p class="callout-text">${data.warningBox}</p>
+             </div>`
+          : ``;
+
+        panel.innerHTML = `
+          <div class="detail-header">
+            <div>
+              <h3 class="detail-title">${data.name}</h3>
+              <p class="detail-subtitle">${data.article} · Supervisory authority: <strong>${data.authority}</strong></p>
+            </div>
+            <span class="stamp-tag ${data.tagClass}">${data.procedure}</span>
+          </div>
+          ${warningHtml}
+          <div class="rule-columns">
+            <div>
+              <p class="rule-group-title">Specific rules and prohibitions</p>
+              <ul class="clean-list">${rulesHtml}</ul>
+            </div>
+            <div>
+              <p class="rule-group-title">Exceptions, notification and enforcement</p>
+              <ul class="clean-list">${exceptionsHtml}</ul>
+            </div>
+          </div>
+        `;
+      }
+      persistState();
+    }
+
+    function syncHeightFromSlider(val) {
+      const numEl = document.getElementById(`calc-height-num`);
+      if (numEl) numEl.value = val;
+      updateSignageCalc();
+    }
+
+    function syncHeightFromNumber(val) {
+      const sliderEl = document.getElementById(`calc-height-slider`);
+      const parsed = parseFloat(val);
+      if (sliderEl && !Number.isNaN(parsed)) {
+        sliderEl.value = Math.min(35, Math.max(1, parsed));
+      }
+      updateSignageCalc();
+    }
+
+    function syncAreaFromSlider(val) {
+      const numEl = document.getElementById(`calc-area-num`);
+      if (numEl) numEl.value = val;
+      updateSignageCalc();
+    }
+
+    function syncAreaFromNumber(val) {
+      const sliderEl = document.getElementById(`calc-area-slider`);
+      const parsed = parseFloat(val);
+      if (sliderEl && !Number.isNaN(parsed)) {
+        sliderEl.value = Math.min(30, Math.max(0.2, parsed));
+      }
+      updateSignageCalc();
+    }
+
+    function applySignagePreset(presetKey) {
+      const mountEl = document.getElementById(`calc-mount-type`);
+      const hSlider = document.getElementById(`calc-height-slider`);
+      const hNum = document.getElementById(`calc-height-num`);
+      const aSlider = document.getElementById(`calc-area-slider`);
+      const aNum = document.getElementById(`calc-area-num`);
+      const herEl = document.getElementById(`calc-heritage`);
+      const durEl = document.getElementById(`calc-duration`);
+
+      if (!mountEl || !hSlider || !hNum || !aSlider || !aNum || !herEl || !durEl) return;
+
+      if (presetKey === `shop`) {
+        mountEl.value = `wall`;
+        hSlider.value = 4; hNum.value = 4;
+        aSlider.value = 2.5; aNum.value = 2.5;
+        herEl.checked = false;
+        durEl.value = `1`;
+      } else if (presetKey === `mini`) {
+        mountEl.value = `wall`;
+        hSlider.value = 3; hNum.value = 3;
+        aSlider.value = 0.8; aNum.value = 0.8;
+        herEl.checked = false;
+        durEl.value = `1`;
+      } else if (presetKey === `tower`) {
+        mountEl.value = `wall`;
+        hSlider.value = 25; hNum.value = 25;
+        aSlider.value = 18; aNum.value = 18;
+        herEl.checked = false;
+        durEl.value = `1`;
+      } else if (presetKey === `heritage`) {
+        mountEl.value = `suspended`;
+        hSlider.value = 6; hNum.value = 6;
+        aSlider.value = 1.5; aNum.value = 1.5;
+        herEl.checked = true;
+        durEl.value = `1`;
+      } else if (presetKey === `projection`) {
+        mountEl.value = `projection`;
+        herEl.checked = false;
+        durEl.value = `0.4`;
+      }
+      updateSignageCalc();
+    }
+
+    function updateSignageCalc() {
+      const mountEl = document.getElementById(`calc-mount-type`);
+      const hNum = document.getElementById(`calc-height-num`);
+      const aNum = document.getElementById(`calc-area-num`);
+      const herEl = document.getElementById(`calc-heritage`);
+      const durEl = document.getElementById(`calc-duration`);
+      const hGroup = document.getElementById(`calc-height-group`);
+      const aGroup = document.getElementById(`calc-area-group`);
+      const areaHint = document.getElementById(`calc-area-hint`);
+      const panel = document.getElementById(`calc-result-panel`);
+
+      if (!mountEl || !hNum || !aNum || !herEl || !durEl || !panel) return;
+
+      const mount = mountEl.value;
+      const height = Math.max(0.1, parseFloat(hNum.value) || 0.1);
+      const area = Math.max(0.1, parseFloat(aNum.value) || 0.1);
+      const isHeritage = herEl.checked;
+      const durationFactor = parseFloat(durEl.value) || 1;
+
+      if (hGroup && aGroup) {
+        const isProj = mount === `projection`;
+        hGroup.style.display = isProj ? `none` : `flex`;
+        aGroup.style.display = isProj ? `none` : `flex`;
+      }
+      if (areaHint) {
+        areaHint.textContent = mount === `suspended`
+          ? `Projecting thresholds: 1 ㎡, 2 ㎡, 5 ㎡`
+          : `Wall-mounted thresholds: 1 ㎡, 5 ㎡, 15 ㎡`;
+      }
+
+      let tierTitle = ``;
+      let tierTag = ``;
+      let tagClass = `stamp-tag--navy`;
+      let dsscuRule = ``;
+      let dsedtRule = ``;
+      let insuranceMin = 0;
+      let annualCap = 0;
+      let notes = [];
+
+      if (mount === `projection`) {
+        tierTitle = `Projected image advertising (Art. 29(2))`;
+        tierTag = isHeritage ? `DSEDT licence required` : `DSEDT registration required`;
+        tagClass = isHeritage ? `stamp-tag--warning` : `stamp-tag--navy`;
+        dsscuRule = `Works licence and prior notice not applicable`;
+        dsedtRule = isHeritage
+          ? `A binding Cultural Affairs Bureau opinion is involved, so a DSEDT licence must be applied for instead (20 working days to rectify · decision within 3 working days once all opinions are received)`
+          : `Register with DSEDT at least 3 working days before installation (10 working days to rectify · certificate issued within 3 working days once documents are complete)`;
+        insuranceMin = 300000;
+        annualCap = 1000;
+        notes.push(`Even though projection advertising involves no wall works, Art. 22(1)(2) still requires civil liability insurance.`);
+      } else {
+        const isWall = mount === `wall`;
+        const t1Area = isWall ? area > 15 : area > 5;
+        const t2Area = isWall ? (area >= 5 && area <= 15) : (area >= 2 && area <= 5);
+        const t3SmallArea = isWall ? (area > 1 && area < 5) : (area > 1 && area < 2);
+        const isTiny = area <= 1;
+
+        if (height > 20.5 || t1Area) {
+          tierTitle = `Tier 1: Large or high-level installation (Implementing Rules Art. 3(1))`;
+          tierTag = `Dual prior approval`;
+          tagClass = `stamp-tag--error`;
+          dsscuRule = `A "works licence" must be obtained from the Public Works Bureau`;
+          dsedtRule = `A "licence" must be applied for from DSEDT (20 working days to rectify · decision within 3 working days once departmental opinions are received)`;
+          insuranceMin = 700000;
+          annualCap = 2000;
+          notes.push(`The licence application must be accompanied by the works licence application submitted to the Public Works Bureau, or the number / copy of the licence already issued (Implementing Rules Art. 12(2)).`);
+          if (isHeritage) {
+            notes.push(`As the site falls within a cultural heritage protection area, a binding opinion from the Cultural Affairs Bureau will also be sought.`);
+          }
+        } else if (height >= 9 && height <= 20.5 && t2Area) {
+          tierTitle = `Tier 2: Mid-to-high-level structure, prior notice (Implementing Rules Art. 3(2))`;
+          tierTag = isHeritage ? `Heritage area: licence instead` : `Registration + engineer certification`;
+          tagClass = `stamp-tag--warning`;
+          dsscuRule = `Exempt from works licence; submit "prior notice + registered civil engineer's statement of responsibility" to the Public Works Bureau`;
+          dsedtRule = isHeritage
+            ? `Under Art. 24(2), a DSEDT "licence" must be applied for instead, accompanied by the Public Works Bureau prior notice and the engineer's statement of responsibility`
+            : `"Register" with DSEDT at least 3 working days before installation (10 working days to rectify · certificate within 3 working days)`;
+          insuranceMin = 300000;
+          annualCap = 1000;
+          notes.push(`A registered civil engineer must sign a statement of responsibility for the structural design and supervision of works.`);
+        } else if (
+          (height >= 9 && height <= 20.5 && (t3SmallArea || isTiny)) ||
+          (height < 9 && t2Area)
+        ) {
+          tierTitle = `Tier 3: Standard prior notice (Implementing Rules Art. 3(3))`;
+          tierTag = isHeritage ? `Heritage area: licence instead` : `Prior notice + registration`;
+          tagClass = `stamp-tag--navy`;
+          dsscuRule = `Exempt from works licence; submit a "prior notice" to the Public Works Bureau under Art. 28 of Administrative Regulation No. 38/2022`;
+          dsedtRule = isHeritage
+            ? `Under Art. 24(2), a DSEDT "licence" must be applied for instead`
+            : `"Register" with DSEDT at least 3 working days before installation (10 working days to rectify · certificate within 3 working days)`;
+          insuranceMin = 300000;
+          annualCap = 1000;
+          notes.push(`No civil engineer's statement of responsibility is needed, but civil liability insurance is still mandatory under Art. 22.`);
+        } else if (height < 9 && t3SmallArea) {
+          tierTitle = `Tier 3 (simplified procedure): Low-level medium sign (Implementing Rules Art. 3(3)(2)(2)/(4))`;
+          tierTag = isHeritage ? `Heritage area: licence instead` : `One-step referral via DSEDT`;
+          tagClass = `stamp-tag--positive`;
+          dsscuRule = `Once documents are submitted to DSEDT, the Public Works Bureau prior notice is "deemed given", and DSEDT forwards them to the Public Works Bureau for filing (Implementing Rules Art. 4(2)–(3))`;
+          dsedtRule = isHeritage
+            ? `Under Art. 24(2), a DSEDT "licence" must be applied for instead`
+            : `"Register" with DSEDT at least 3 working days before installation (certificate within 3 working days)`;
+          insuranceMin = 300000;
+          annualCap = 1000;
+          notes.push(`Common shopfront sizes for small businesses qualify for a "one-stop" simplified notice, avoiding separate submissions to two bureaux.`);
+        } else {
+          tierTitle = `Tier 4: Small low-level advertising structure (Implementing Rules Art. 3(4))`;
+          tierTag = isHeritage ? `Heritage exception: licence still required` : `Dual exemption`;
+          tagClass = isHeritage ? `stamp-tag--warning` : `stamp-tag--positive`;
+          dsscuRule = `Exempt from works licence; no prior notice required`;
+          dsedtRule = isHeritage
+            ? `Although Tier 4 in size, a binding Cultural Affairs Bureau opinion is required, so a DSEDT "licence" must still be applied for under Art. 24(2)`
+            : `No DSEDT licence or registration required`;
+          insuranceMin = 0;
+          annualCap = 0;
+          notes.push(
+            isHeritage
+              ? `Note: Art. 22(1) does not cover Art. 23(1)(4), so the law imposes no mandatory insurance; however, as public safety is involved, you should assess your own cover.`
+              : `As long as the sign is kept clean, tidy and structurally safe, signs below 9 m with an area of 1 m² or less are exempt from licensing, registration and mandatory insurance.`
+          );
+        }
+      }
+
+      const periodCap = Math.round(annualCap * durationFactor);
+      const insuranceDisplay = insuranceMin > 0 ? formatCurrency(insuranceMin) : `No mandatory minimum`;
+      const premiumDisplay = annualCap > 0
+        ? `Cap for this period ${formatCurrency(periodCap)} (annual premium cap ${formatCurrency(annualCap)})`
+        : `No mandatory insurance requirement`;
+
+      const notesHtml = notes.map((n) => `<li>${n}</li>`).join(``);
+
+      panel.innerHTML = `
+        <div class="detail-header">
+          <div>
+            <h3 class="detail-title">${tierTitle}</h3>
+            <p class="detail-subtitle">${mount === `projection` ? `Projected image advertising` : `${mount === `wall` ? `Wall-mounted` : `Projecting`} · ${height} m above road · ${area} m² area`}${isHeritage ? ` · Heritage opinion required` : ``}</p>
+          </div>
+          <span class="stamp-tag ${tagClass}">${tierTag}</span>
+        </div>
+
+        <div class="figure-grid">
+          <div class="figure-card">
+            <span class="figure-label">Minimum cover per incident</span>
+            <span class="figure-value">${insuranceDisplay}</span>
+            <span class="figure-delta">${insuranceMin > 0 ? `Must be insured with an insurer authorised in Macao` : `Exempt under Art. 23(1)(4)`}</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">Statutory premium cap (basic cover)</span>
+            <span class="figure-value">${annualCap > 0 ? formatCurrency(periodCap) : `—`}</span>
+            <span class="figure-delta">${premiumDisplay}</span>
+          </div>
+        </div>
+
+        <div class="summary-list">
+          <div class="summary-row">
+            <span class="summary-key">Public Works Bureau (DSSCU) procedure</span>
+            <span class="summary-val">${dsscuRule}</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-key">DSEDT procedure</span>
+            <span class="summary-val">${dsedtRule}</span>
+          </div>
+        </div>
+
+        <div>
+          <p class="rule-group-title">Practical notes</p>
+          <ul class="clean-list">${notesHtml}</ul>
+        </div>
+      `;
+    }
+
+    function getPenaltyDataset(mode) {
+      const base = [
+        { label: `General (advertiser / operator / disseminator)`, min: 2000, max: 50000 },
+        { label: `Endorser / live streamer / platform / non-cooperation`, min: 2000, max: 50000 },
+        { label: `Moderate (misleading, special sectors, insurance / registration)`, min: 5000, max: 80000 },
+        { label: `Serious (public order, prohibited content, unlicensed installation)`, min: 20000, max: 100000 }
+      ];
+      return base.map((row) => {
+        if (mode === `negligence`) {
+          return { label: row.label, min: row.min * 0.5, max: row.max * 0.5 };
+        }
+        if (mode === `recidivism`) {
+          return { label: row.label, min: Math.round(row.min * 1.25), max: row.max };
+        }
+        return row;
+      });
+    }
+
+    function setPenaltyMode(mode) {
+      appState.penaltyMode = mode;
+      const btns = document.querySelectorAll(`[data-pmode]`);
+      btns.forEach((btn) => {
+        btn.classList.toggle(`is-selected`, btn.dataset.pmode === mode);
+      });
+
+      const descEl = document.getElementById(`penalty-mode-desc`);
+      if (descEl) {
+        if (mode === `negligence`) {
+          descEl.textContent = `Negligence (Art. 43): the minimum and maximum of all fines are reduced by half (50%)`;
+        } else if (mode === `recidivism`) {
+          descEl.textContent = `Recidivism (Art. 48): where the same type of infringement is repeated within 1 year of the previous decision becoming unappealable and less than 5 years after the previous infringement, the minimum fine is increased by one quarter (+25%); the maximum is unchanged`;
+        } else {
+          descEl.textContent = `Standard intentional infringement (Art. 41): bars show the statutory minimum-to-maximum fine range for each category of administrative infringement (MOP)`;
+        }
+      }
+      renderPenaltyChart();
+      persistState();
+    }
+
+    function renderPenaltyChart() {
+      const canvas = document.getElementById(`penalty-chart`);
+      if (!canvas || typeof Chart === `undefined`) return;
+
+      const styles = getComputedStyle(document.documentElement);
+      const cNavy = styles.getPropertyValue(`--data-1`).trim();
+      const cBrass = styles.getPropertyValue(`--data-2`).trim();
+      const cGreen = styles.getPropertyValue(`--data-3`).trim();
+      const cGrid = styles.getPropertyValue(`--outline-variant`).trim();
+      const cInk = styles.getPropertyValue(`--on-surface`).trim();
+      const cMuted = styles.getPropertyValue(`--on-surface-variant`).trim();
+
+      const rows = getPenaltyDataset(appState.penaltyMode);
+      const barColor = appState.penaltyMode === `negligence`
+        ? cGreen
+        : (appState.penaltyMode === `recidivism` ? cBrass : cNavy);
+
+      const chartData = {
+        labels: rows.map((r) => r.label),
+        datasets: [
+          {
+            label: `Statutory fine range (MOP)`,
+            data: rows.map((r) => [r.min, r.max]),
+            backgroundColor: barColor,
+            borderWidth: 0,
+            borderRadius: 2,
+            barPercentage: 0.55
+          }
+        ]
+      };
+
+      const options = {
+        indexAxis: `y`,
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: function (ctx) {
+                const raw = ctx.raw;
+                return `MOP ${Number(raw[0]).toLocaleString(`en-US`)} to MOP ${Number(raw[1]).toLocaleString(`en-US`)}`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            min: 0,
+            max: 110000,
+            grid: { color: cGrid },
+            ticks: {
+              color: cMuted,
+              callback: function (value) {
+                return value === 0 ? `0` : `${value / 1000}k`;
+              }
+            },
+            title: {
+              display: true,
+              text: `Fine amount (Macao Patacas, MOP)`,
+              color: cInk
+            }
+          },
+          y: {
+            grid: { display: false },
+            ticks: {
+              color: cInk,
+              font: { size: 12, weight: `600` }
+            }
+          }
+        }
+      };
+
+      if (penaltyChartInstance) {
+        penaltyChartInstance.data = chartData;
+        penaltyChartInstance.update();
+      } else {
+        penaltyChartInstance = new Chart(canvas, {
+          type: `bar`,
+          data: chartData,
+          options: options
+        });
+      }
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById(`checklist-container`);
+      if (!container) return;
+
+      container.innerHTML = CHECKLIST_ITEMS.map((item) => {
+        const isChecked = appState.checkedIds.includes(item.id);
+        return `
+          <label class="check-item ${isChecked ? `is-done` : ``}" for="${item.id}">
+            <input type="checkbox" id="${item.id}" ${isChecked ? `checked` : ``} onchange="toggleChecklistItem('${item.id}')">
+            <span>
+              <span class="check-item-title">${item.title}</span>
+              <span class="check-item-desc">${item.desc}</span>
+            </span>
+            <span class="stamp-tag ${isChecked ? `stamp-tag--positive` : ``}">${item.tag}</span>
+          </label>
+        `;
+      }).join(``);
+
+      updateChecklistSummary();
+    }
+
+    function toggleChecklistItem(itemId) {
+      const idx = appState.checkedIds.indexOf(itemId);
+      if (idx === -1) {
+        appState.checkedIds.push(itemId);
+      } else {
+        appState.checkedIds.splice(idx, 1);
+      }
+      renderChecklist();
+      persistState();
+    }
+
+    function updateChecklistSummary() {
+      const done = appState.checkedIds.length;
+      const total = CHECKLIST_ITEMS.length;
+      const pct = Math.round((done / total) * 100);
+
+      const statusLine = document.getElementById(`checklist-status-line`);
+      const asideFill = document.getElementById(`aside-progress-fill`);
+      const asideText = document.getElementById(`aside-progress-text`);
+
+      if (statusLine) {
+        statusLine.textContent = done === 0
+          ? `No items ticked yet (${total} in total). Please review each item according to your business type; progress is saved automatically.`
+          : (done === total
+            ? `All ${total} compliance checks completed (100%). We recommend exporting the record for your files.`
+            : `${done} / ${total} completed (${pct}%), ${total - done} remaining.`);
+      }
+      if (asideFill) asideFill.style.width = `${pct}%`;
+      if (asideText) asideText.textContent = `${done} / ${total} completed (${pct}%)`;
+    }
+
+    function resetChecklist(btn) {
+      const feedbackEl = document.getElementById(`checklist-feedback`);
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Click again to confirm reset`;
+        if (feedbackEl) feedbackEl.textContent = `Click "Reset list" again to clear all ticked items.`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Reset list`;
+      }
+      appState.checkedIds = [];
+      renderChecklist();
+      persistState();
+      if (feedbackEl) feedbackEl.textContent = `All self-check items have been reset.`;
+    }
+
+    function exportChecklist() {
+      const lines = [
+        `Macao 2027 Advertising Law — Compliance Self-Check Record`,
+        `Basis: Law No. 7/2026 (Advertising Law) and Administrative Regulation No. 36/2026 (Implementing Rules of the Advertising Law)`,
+        `Progress: ${appState.checkedIds.length} / ${CHECKLIST_ITEMS.length} items`,
+        `--------------------------------------------------`
+      ];
+      CHECKLIST_ITEMS.forEach((item, index) => {
+        const mark = appState.checkedIds.includes(item.id) ? `[Done]` : `[Pending]`;
+        lines.push(`${index + 1}. ${mark} (${item.tag}) ${item.title}`);
+        lines.push(`   ${item.desc}`);
+      });
+
+      const content = lines.join(`\n`);
+      const feedbackEl = document.getElementById(`checklist-feedback`);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `macau-advertising-law-2027-checklist-en.txt`
+        });
+        if (feedbackEl) feedbackEl.textContent = `Compliance self-check record exported (macau-advertising-law-2027-checklist-en.txt).`;
+      } else {
+        const blob = new Blob([content], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement(`a`);
+        link.href = url;
+        link.download = `macau-advertising-law-2027-checklist-en.txt`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+        if (feedbackEl) feedbackEl.textContent = `The compliance self-check record has been generated and downloaded.`;
+      }
+    }
+
+    function updateCountdown() {
+      const badge = document.getElementById(`countdown-badge`);
+      if (!badge) return;
+      const target = new Date(2027, 0, 1);
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const diffDays = Math.ceil((target.getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
+      if (diffDays > 1) {
+        badge.textContent = `${diffDays} days until entry into force`;
+      } else if (diffDays === 1) {
+        badge.textContent = `1 day until entry into force`;
+      } else if (diffDays === 0) {
+        badge.textContent = `In force from today (1 January 2027)`;
+      } else {
+        badge.textContent = `In force since 1 January 2027`;
+      }
+    }
+
+    function setupScrollSpy() {
+      const links = document.querySelectorAll(`.toc-link`);
+      const sections = document.querySelectorAll(`.section-block`);
+      if (!links.length || !sections.length || typeof IntersectionObserver === `undefined`) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute(`id`);
+            links.forEach((l) => {
+              l.classList.toggle(`is-active`, l.getAttribute(`href`) === `#${id}`);
+            });
+          }
+        });
+      }, { rootMargin: `-15% 0px -70% 0px`, threshold: 0.05 });
+
+      sections.forEach((sec) => observer.observe(sec));
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState({
+            selectedRole: appState.selectedRole,
+            selectedSector: appState.selectedSector,
+            penaltyMode: appState.penaltyMode,
+            checkedIds: appState.checkedIds
+          });
+        } catch (err) {
+          /* Ignore persistence errors in standalone preview */
+        }
+      }
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (saved.selectedRole && ROLE_DATA[saved.selectedRole]) {
+              appState.selectedRole = saved.selectedRole;
+            }
+            if (saved.selectedSector && SECTOR_DATA[saved.selectedSector]) {
+              appState.selectedSector = saved.selectedSector;
+            }
+            if (saved.penaltyMode) {
+              appState.penaltyMode = saved.penaltyMode;
+            }
+            if (Array.isArray(saved.checkedIds)) {
+              appState.checkedIds = saved.checkedIds.filter((id) => CHECKLIST_ITEMS.some((c) => c.id === id));
+            }
+          }
+        } catch (err) {
+          /* Fallback to default state */
+        }
+      }
+
+      updateCountdown();
+      selectRole(appState.selectedRole);
+      selectSector(appState.selectedSector);
+      updateSignageCalc();
+      setPenaltyMode(appState.penaltyMode);
+      renderChecklist();
+      setupScrollSpy();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, function () {
+      initApp();
+    });
+  </script>
+</body>
+</html>
