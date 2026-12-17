@@ -1,0 +1,2263 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="charter">
+  <title>二零二七澳門《廣告法》新制全解｜第 7/2026 號法律及施行細則實務指南</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Charter) */
+      --background: #f7f4ec;
+      --surface-container-low: #fffdf8;
+      --surface-container: #ece5d4;
+      --surface-container-high: #e3dac4;
+
+      /* Ink */
+      --on-surface: #1c1f26;
+      --on-surface-variant: #4f5360;
+
+      /* Rules */
+      --outline: #b08d57;
+      --outline-variant: #d9cfb8;
+
+      /* Accents */
+      --primary: #14213d;
+      --on-primary: #f7f4ec;
+      --on-primary-muted: #d4d9e4;
+      --on-primary-brass: #e0c79c;
+      --primary-container: #e3e6ee;
+      --on-primary-container: #14213d;
+      --primary-hover: #0e182e;
+      --secondary: #2d5a4a;
+      --secondary-soft: #e6efe9;
+      --tertiary: #8a6a35;
+      --error: #9b2c2c;
+      --error-soft: #f9ebeb;
+      --on-error: #f7f4ec;
+
+      /* Data series */
+      --data-1: #14213d;
+      --data-2: #8a6a35;
+      --data-3: #2d5a4a;
+      --data-4: #5b7aa0;
+      --data-context: #c2bba9;
+
+      /* Fonts */
+      --font-headline: 'Noto Serif TC', 'Libre Caslon Text', serif;
+      --font-body: 'Noto Sans TC', 'Inter', sans-serif;
+      --font-label: 'Noto Sans TC', 'Inter', sans-serif;
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      /* Style effects */
+      --brass-rule: 2px solid var(--outline);
+      --brass-rule-thick: 3px solid var(--outline);
+      --hairline: 1px solid var(--outline-variant);
+      --leaf-underline: 0 1px 0 var(--outline-variant);
+      --navy-rule: 1px solid var(--primary);
+
+      /* Shared semantic & focus tokens */
+      --positive: #2d5a4a;
+      --warning: #9a5b13;
+      --warning-soft: #fbf3e4;
+      --focus: #14213d;
+
+      /* Type scale (Narrative, tuned for CJK clarity) */
+      --display-size: clamp(2rem, 1.4rem + 2.5vw, 3.25rem);
+      --headline-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.05rem);
+      --subhead-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+      --body-size: clamp(1rem, 0.96rem + 0.15vw, 1.0625rem);
+      --label-size: 0.8125rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .title-band :focus-visible {
+      outline: 2px solid var(--on-primary-brass);
+      outline-offset: 2px;
+    }
+
+    /* Title Band (Charter treatment 1 & 2) */
+    .title-band {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      padding: var(--space-2xl) var(--space-lg) var(--space-xl);
+      border-bottom: var(--brass-rule-thick);
+    }
+    .title-band-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .title-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-primary-brass);
+      letter-spacing: 0;
+      margin: 0 0 var(--space-sm) 0;
+    }
+    .title-band h1 {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--on-primary);
+      margin: 0 0 var(--space-md) 0;
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline);
+    }
+    .title-band .lede {
+      font-size: var(--subhead-size);
+      line-height: 1.55;
+      color: var(--on-primary-muted);
+      max-width: 68ch;
+      margin: 0 0 var(--space-lg) 0;
+    }
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md) var(--space-xl);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline);
+      font-size: var(--label-size);
+      color: var(--on-primary-muted);
+    }
+    .meta-item {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+    .meta-item strong {
+      color: var(--on-primary-brass);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Main Asymmetric Grid */
+    .page-grid {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-2xl);
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+      align-items: start;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Sidebar TOC */
+    .toc-rail {
+      position: sticky;
+      top: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .toc-box {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-md);
+      border-radius: var(--rounded-lg);
+    }
+    .toc-heading {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-sm) 0;
+      padding-bottom: var(--space-xs);
+      border-bottom: var(--hairline);
+    }
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .toc-link {
+      display: block;
+      padding: var(--space-xs) 0;
+      font-size: var(--label-size);
+      color: var(--on-surface);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .toc-link:hover {
+      color: var(--primary);
+      border-bottom-color: var(--outline);
+    }
+    .toc-link.is-active {
+      color: var(--primary);
+      font-weight: 700;
+      border-bottom: var(--brass-rule);
+    }
+    .toc-progress-bar {
+      width: 100%;
+      height: 6px;
+      background-color: var(--surface-container);
+      margin: var(--space-sm) 0 var(--space-xs);
+      overflow: hidden;
+    }
+    .toc-progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .toc-progress-text {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+      margin: 0;
+    }
+
+    /* Editorial Main Column */
+    .editorial-main {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2xl);
+    }
+
+    /* Typography helpers */
+    .prose {
+      max-width: 66ch;
+      margin: 0 0 var(--space-md) 0;
+      color: var(--on-surface);
+    }
+    .prose-lead {
+      max-width: 66ch;
+      font-size: var(--subhead-size);
+      line-height: 1.55;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-lg) 0;
+    }
+    .inline-link {
+      color: var(--primary);
+      text-decoration: underline;
+      text-decoration-color: var(--outline);
+      text-underline-offset: 3px;
+      transition: text-decoration-thickness var(--dur-micro) var(--ease-out);
+    }
+    .inline-link:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    /* Section Headings (Charter treatment 5) */
+    .section-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      scroll-margin-top: var(--space-lg);
+    }
+    .section-head {
+      border-top: var(--brass-rule);
+      padding-top: var(--space-md);
+      border-bottom: var(--hairline);
+      padding-bottom: var(--space-sm);
+    }
+    .section-kicker {
+      display: block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+      margin-bottom: var(--space-xs);
+    }
+    .section-head h2 {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 400;
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    h3 {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--primary);
+      margin: var(--space-sm) 0 var(--space-xs) 0;
+    }
+
+    /* Figure Cards (Charter treatment 3 & 4) */
+    .figure-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .figure-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+    }
+    .figure-value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+      font-weight: 400;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums lining-nums;
+      color: var(--on-surface);
+    }
+    .figure-delta {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+      margin-top: var(--space-xs);
+    }
+    .figure-delta--positive {
+      color: var(--secondary);
+    }
+
+    /* Stamp Tags */
+    .stamp-tag {
+      display: inline-block;
+      border: 1px solid var(--outline);
+      background-color: transparent;
+      color: var(--tertiary);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      line-height: 1.2;
+    }
+    .stamp-tag--navy {
+      border-color: var(--primary);
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .stamp-tag--positive {
+      border-color: var(--secondary);
+      background-color: var(--secondary-soft);
+      color: var(--secondary);
+    }
+    .stamp-tag--error {
+      border-color: var(--error);
+      background-color: var(--error-soft);
+      color: var(--error);
+    }
+    .stamp-tag--warning {
+      border-color: var(--warning);
+      background-color: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      font-size: var(--label-size);
+      font-weight: 600;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+    }
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary);
+      border: var(--navy-rule);
+    }
+    .btn-secondary:hover {
+      background-color: var(--primary-container);
+    }
+    .btn-choice {
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      text-align: left;
+      justify-content: flex-start;
+    }
+    .btn-choice:hover {
+      background-color: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .btn-choice.is-selected {
+      background-color: var(--primary-container);
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      box-shadow: inset 3px 0 0 var(--primary);
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    /* Interactive Explorer Containers */
+    .explorer-shell {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .explorer-menu {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .detail-leaf {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .detail-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--hairline);
+    }
+    .detail-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0;
+    }
+    .detail-subtitle {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: var(--space-xs) 0 0 0;
+    }
+
+    .rule-columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .rule-group-title {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-sm) 0;
+      padding-bottom: var(--space-xs);
+      border-bottom: var(--hairline);
+    }
+    .clean-list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .clean-list li {
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+    }
+
+    /* Callout / Mandatory Warning Box */
+    .callout-leaf {
+      background-color: var(--surface-container);
+      border-left: 3px solid var(--outline);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded);
+    }
+    .callout-leaf--error {
+      background-color: var(--error-soft);
+      border-left-color: var(--error);
+    }
+    .callout-title {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs) 0;
+    }
+    .callout-text {
+      font-size: 0.9375rem;
+      margin: 0;
+      color: var(--on-surface);
+      white-space: pre-line;
+    }
+
+    /* Tables (Charter style: no vertical lines, surface-container-high header, pale hairlines) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-bottom: var(--brass-rule);
+    }
+    table.charter-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      background-color: var(--surface-container-low);
+    }
+    .charter-table thead th {
+      background-color: var(--surface-container-high);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--brass-rule);
+    }
+    .charter-table thead th.num,
+    .charter-table tbody td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .charter-table tbody td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--hairline);
+      vertical-align: top;
+      color: var(--on-surface);
+    }
+    .charter-table tbody tr:hover {
+      background-color: var(--surface-container);
+    }
+
+    /* Sector Pill/Choice Bar */
+    .choice-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* Calculator Layout */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .calc-inputs {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--hairline);
+    }
+    .preset-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: var(--label-size);
+      font-weight: 500;
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      cursor: pointer;
+    }
+    .preset-btn:hover {
+      background-color: var(--surface-container-high);
+      border-color: var(--outline);
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .field-hint {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    .charter-select,
+    .charter-number {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      font-size: 0.9375rem;
+    }
+    .charter-select {
+      padding-right: var(--space-xl);
+    }
+    .charter-select:focus,
+    .charter-number:focus {
+      border-color: var(--primary);
+    }
+    .slider-pair {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 104px;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .charter-range {
+      width: 100%;
+      height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm);
+      background-color: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      cursor: pointer;
+    }
+    .checkbox-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    /* Result Schedule Rows */
+    .summary-list {
+      display: flex;
+      flex-direction: column;
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      padding: var(--space-sm) 0;
+      border-bottom: var(--hairline);
+    }
+    .summary-key {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      flex-shrink: 0;
+    }
+    .summary-val {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--on-surface);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Chart Container */
+    .chart-panel {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .chart-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+    .chart-box {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+      height: 380px;
+    }
+
+    /* Checklist */
+    .checklist-card {
+      background-color: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .checklist-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+    }
+    .checklist-items {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .check-item {
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: start;
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid var(--outline-variant);
+      background-color: var(--background);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-item:hover {
+      background-color: var(--surface-container);
+    }
+    .check-item.is-done {
+      background-color: var(--secondary-soft);
+      border-color: var(--secondary);
+    }
+    .check-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+    .check-item-title {
+      font-weight: 600;
+      color: var(--on-surface);
+      display: block;
+    }
+    .check-item-desc {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      display: block;
+      margin-top: 2px;
+    }
+    .inline-status {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      min-height: 1.2em;
+    }
+
+    /* Footer */
+    .source-footer {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: var(--space-lg) var(--space-lg) var(--space-2xl);
+      border-top: var(--brass-rule);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+      line-height: 1.6;
+    }
+
+    /* Container Queries */
+    .card-wrapper { container-type: inline-size; }
+    @container (max-width: 520px) {
+      .summary-row {
+        flex-direction: column;
+        gap: var(--space-xs);
+      }
+      .summary-val {
+        text-align: left;
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+      }
+      aside {
+        display: none;
+      }
+      .explorer-shell,
+      .calc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+        padding: var(--space-md);
+      }
+      aside {
+        display: none;
+      }
+      body {
+        padding: 0;
+      }
+      .title-band {
+        padding: var(--space-xl) var(--space-md) var(--space-lg);
+      }
+      .check-item {
+        grid-template-columns: 24px minmax(0, 1fr);
+      }
+      .check-item .stamp-tag {
+        grid-column: 2;
+        justify-self: start;
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="title-band">
+    <div class="title-band-inner">
+      <p class="title-kicker">澳門特別行政區法律實務解析 · 第 7/2026 號法律及第 36/2026 號行政法規</p>
+      <h1>二零二七澳門《廣告法》新制全解</h1>
+      <p class="lede">由傳統店鋪招牌到線上直播行銷，由強制民事責任保險到「先勸誡、後處罰」執法轉向——整理全澳廣告活動在二零二七年一月一日新制生效前的合規邊界、計算標準與銜接手續。</p>
+      <div class="meta-strip">
+        <div class="meta-item"><span>法律公佈：</span><strong>2026年5月11日</strong></div>
+        <div class="meta-item"><span>施行細則：</span><strong>2026年11月30日</strong></div>
+        <div class="meta-item"><span>全面生效：</span><strong>2027年1月1日</strong></div>
+        <div class="meta-item"><span>銜接狀態：</span><strong id="countdown-badge">距離生效尚餘 15 日</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-grid">
+    <aside class="toc-rail" aria-label="章節導覽">
+      <nav class="toc-box">
+        <p class="toc-heading">章節目錄</p>
+        <ul class="toc-list">
+          <li><a href="#sec-overview" class="toc-link is-active">核心變革概覽</a></li>
+          <li><a href="#sec-subjects" class="toc-link">一、六類主體與數位義務</a></li>
+          <li><a href="#sec-sectors" class="toc-link">二、內容紅線與七大行業</a></li>
+          <li><a href="#sec-signage" class="toc-link">三、招牌分級與保險試算</a></li>
+          <li><a href="#sec-enforcement" class="toc-link">四、監察職權與處罰制度</a></li>
+          <li><a href="#sec-transition" class="toc-link">五、舊照過渡與自查清單</a></li>
+        </ul>
+      </nav>
+
+      <div class="toc-box">
+        <p class="toc-heading">合規自查進度</p>
+        <div class="toc-progress-bar" aria-hidden="true">
+          <div class="toc-progress-fill" id="aside-progress-fill"></div>
+        </div>
+        <p class="toc-progress-text" id="aside-progress-text">已完成 0 / 10 項</p>
+      </div>
+
+      <div class="toc-box">
+        <p class="toc-heading">四大監察實體</p>
+        <p class="field-hint"><strong>經科局 (DSEDT)</strong>：一般廣告、車輛、房地產、博彩及廣告物安裝</p>
+        <p class="field-hint" style="margin-top: var(--space-xs);"><strong>藥監局 (ISAF)</strong>：醫療器械、保健產品、奶粉及藥品</p>
+        <p class="field-hint" style="margin-top: var(--space-xs);"><strong>衛生局 (SS)</strong>：酒精飲料廣告</p>
+        <p class="field-hint" style="margin-top: var(--space-xs);"><strong>治安警 (CPSP)</strong>：武器及相關物品</p>
+      </div>
+    </aside>
+
+    <main class="editorial-main">
+      <!-- Overview -->
+      <section id="sec-overview" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">立法背景與體系重構</span>
+          <h2>取代實施近三十八年的舊法，將數位行銷與實體安全納入同一框架</h2>
+        </div>
+
+        <p class="prose-lead">自一九八九年頒佈第 7/89/M 號法律《廣告活動》以來，澳門商業宣傳已從街頭燈箱擴展至社交媒體、演算法彈窗及跨境直播帶貨。第 7/2026 號法律《廣告法》連同第 36/2026 號行政法規《廣告法施行細則》將於二零二七年一月一日同步生效，一方面將戶外招牌審批權由市政署移交至經濟及科技發展局並以電子平台統一辦理，另一方面釐清代言人、直播主及互聯網平台的法定責任。</p>
+
+        <div class="figure-grid">
+          <div class="figure-card">
+            <span class="figure-label">法制跨度</span>
+            <span class="figure-value">1989 → 2027</span>
+            <span class="figure-delta">廢止第 7/89/M 號法律及《公共地方總規章》相關條文</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">民事責任最低保額</span>
+            <span class="figure-value">30萬 / 70萬</span>
+            <span class="figure-delta">每起事故澳門元（依安裝高度及面積分級）</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">最高行政罰款</span>
+            <span class="figure-value">MOP 100,000</span>
+            <span class="figure-delta">嚴重違法上限；過失違法上下限減半</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">特定產品事前報備</span>
+            <span class="figure-value">至少 5 工作日</span>
+            <span class="figure-delta figure-delta--positive">醫療器械、保健品及奶粉須向藥監局預先報備</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: 6 Subjects -->
+      <section id="sec-subjects" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">第一章與第三章第一節 · 第 3 條、第 11 至 13 條、第 40 至 41 條</span>
+          <h2>從幕後出資到鏡頭前帶貨：六類參與主體各有獨立紅線</h2>
+        </div>
+
+        <p class="prose">新法第二條訂明，只要透過任何有形或無形工具（包括報章、電子螢幕、網頁、應用程式及社交媒體）在澳門特區發佈涉及商品或服務的商業宣傳，均受本法規範。第 3 條進一步界定六類參與實體；其中廣告主、廣告經營者及廣告發佈者如違法發佈廣告對第三人造成損害，須負<strong>連帶民事責任</strong>（第 40 條），除非證明本身無過錯。請點選下方各主體，檢視其專屬法定義務與罰則。</p>
+
+        <div class="explorer-shell" id="role-explorer">
+          <div class="explorer-menu" role="tablist" aria-label="選擇廣告參與主體">
+            <button type="button" role="tab" aria-selected="true" class="btn btn-choice is-selected" data-role="advertiser" onclick="selectRole('advertiser')">廣告主（Anunciante）</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="operator" onclick="selectRole('operator')">廣告經營者（Operador）</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="divulgador" onclick="selectRole('divulgador')">廣告發佈者（Divulgador）</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="ambassador" onclick="selectRole('ambassador')">廣告代言人（Embaixador）</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="livestream" onclick="selectRole('livestream')">直播行銷人員（Live Streamer）</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-role="platform" onclick="selectRole('platform')">互聯網平台經營或管理者</button>
+          </div>
+
+          <div class="detail-leaf card-wrapper" id="role-detail-panel" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: General Principles & 7 Sectors -->
+      <section id="sec-sectors" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">第二章及第三章第二節 · 第 4 至 20 條、第 59 至 62 條</span>
+          <h2>一般原則與七大特定行業：不容觸碰的內容邊界與強制警語</h2>
+        </div>
+
+        <p class="prose">無論推廣任何行業，所有商業廣告均須同時符合第二章的七項底線：<strong>合法性</strong>（第 4 條）、<strong>可識別性</strong>（第 5 條，禁止潛意識或隱藏廣告）、<strong>真實性</strong>（第 6 條，促銷須標明期間、限量、參與方式、附加費及限制條款；引用數據須標出處，且監察實體可要求提供實證）、禁止<strong>誤導性廣告</strong>（第 7 條，即便事實準確但整體印象誤導亦屬違法）、遵守 <strong>11 類受禁止內容</strong>（第 8 條，含未經同意使用他人姓名肖像及損害國家尊嚴等）、<strong>保護未成年人</strong>（第 9 條，禁慫恿購買或要求父母購買，亦禁呈現可被模仿的危險情境），以及<strong>比較廣告</strong>的六項累積要件（第 10 條）。</p>
+
+        <div class="callout-leaf">
+          <p class="callout-title">舉證責任提示（第 6 條第 6 款、第 8 條第 2 款、第 10 條第 2 款）</p>
+          <p class="callout-text">監察實體有權要求廣告主、經營者、發佈者、代言人及直播行銷人員在指定期間內提交證明廣告陳述屬實的文件，逾期不提交即推定有關事實為不準確；涉及人物肖像或比較廣告時，亦須能出示當事人同意證明及客觀比較證據。</p>
+        </div>
+
+        <div>
+          <h3>點選特定商品或服務類別，查閱專屬報備、禁止條款與強制警語</h3>
+          <div class="choice-row" style="margin-top: var(--space-sm);" role="tablist" aria-label="選擇特定行業">
+            <button type="button" role="tab" aria-selected="true" class="btn btn-choice is-selected" data-sector="alcohol" onclick="selectSector('alcohol')">酒精飲料</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="medical_device" onclick="selectSector('medical_device')">醫療器械</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="supplement" onclick="selectSector('supplement')">保健產品及奶粉</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="medicine" onclick="selectSector('medicine')">藥品及展銷會</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="realestate" onclick="selectSector('realestate')">房地產</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="vehicle" onclick="selectSector('vehicle')">車輛</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-choice" data-sector="gaming_arms" onclick="selectSector('gaming_arms')">博彩與武器</button>
+          </div>
+        </div>
+
+        <div class="detail-leaf card-wrapper" id="sector-detail-panel" aria-live="polite">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Section 3: Signage Tiers & Insurance Calculator -->
+      <section id="sec-signage" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">第四章 · 第 21 至 36 條及施行細則第 3 至 20 條</span>
+          <h2>商戶招牌亦屬廣告物：安裝分級、許可登記與強制保險試算</h2>
+        </div>
+
+        <p class="prose">第 21 條第 1 款明確規定，即使僅標示商業名稱、場所名稱、商號、標誌、商標或簡單提及業務性質的店鋪招牌，亦屬「廣告物」。新法按安裝方式、最高點與道路的垂直距離及展示面積劃分四個等級，分別對接土地工務局（DSSCU）的工程程序與經科局（DSEDT）的「許可」或「登記」制度。此外，第 58 條同步修訂《文化遺產保護法》第 35 條：緩衝區內的<strong>室內廣告</strong>，以及不屬已公佈風貌街道或非緊接被評定不動產地段的廣告，將豁免文化局預先評估及具約束力意見。</p>
+
+        <div class="calc-grid" id="signage-calculator">
+          <div class="calc-inputs">
+            <div class="field-group">
+              <span class="field-label">快速載入常見商戶場景</span>
+              <div class="preset-row">
+                <button type="button" class="preset-btn" onclick="applySignagePreset('shop')">街角小店靠牆招牌 (2.5㎡ / 4m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('mini')">小型門牌燈箱 (0.8㎡ / 3m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('tower')">大廈外牆巨幕 (18㎡ / 25m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('heritage')">風貌街道伸出招牌 (1.5㎡ / 6m)</button>
+                <button type="button" class="preset-btn" onclick="applySignagePreset('projection')">節慶活動外牆投影 (2個月)</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calc-mount-type">廣告物安裝方式</label>
+              <select id="calc-mount-type" class="charter-select" onchange="updateSignageCalc()">
+                <option value="wall">靠牆式廣告物（平面貼附牆面）</option>
+                <option value="suspended">伸出式廣告物（懸掛或伸出外牆）</option>
+                <option value="projection">透過投影設備投射影像的廣告</option>
+              </select>
+            </div>
+
+            <div class="field-group" id="calc-height-group">
+              <label class="field-label" for="calc-height-num">最高點與道路的垂直距離（米）</label>
+              <p class="field-hint">關鍵門檻：少於 9 米、9 至 20.5 米、多於 20.5 米</p>
+              <div class="slider-pair">
+                <input type="range" id="calc-height-slider" class="charter-range" min="1" max="35" step="0.5" value="4" oninput="syncHeightFromSlider(this.value)">
+                <input type="number" id="calc-height-num" class="charter-number" min="0.5" max="100" step="0.5" value="4" oninput="syncHeightFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group" id="calc-area-group">
+              <label class="field-label" for="calc-area-num">廣告物展示面積（平方米）</label>
+              <p class="field-hint" id="calc-area-hint">靠牆式門檻：1 ㎡、5 ㎡、15 ㎡</p>
+              <div class="slider-pair">
+                <input type="range" id="calc-area-slider" class="charter-range" min="0.2" max="30" step="0.1" value="2.5" oninput="syncAreaFromSlider(this.value)">
+                <input type="number" id="calc-area-num" class="charter-number" min="0.1" max="200" step="0.1" value="2.5" oninput="syncAreaFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">文化遺產保護範圍檢核</span>
+              <label class="checkbox-row" for="calc-heritage">
+                <input type="checkbox" id="calc-heritage" onchange="updateSignageCalc()">
+                <span>屬被評定不動產、具建築藝術價值樓宇，或位於緩衝區風貌街道／緊接相鄰地段的室外廣告（依法須先獲文化局具約束力意見）</span>
+              </label>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calc-duration">民事責任保險投保期間（供計算短期保費上限）</label>
+              <select id="calc-duration" class="charter-select" onchange="updateSignageCalc()">
+                <option value="0.2">短期：1 個月或以下（年保費 20%）</option>
+                <option value="0.4">短期：1 個月以上至 3 個月（年保費 40%）</option>
+                <option value="0.6">短期：3 個月以上至 5 個月（年保費 60%）</option>
+                <option value="0.8">短期：5 個月以上至 8 個月（年保費 80%）</option>
+                <option value="1" selected>長期／一年期：8 個月以上至 1 年（年保費 100%）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="detail-leaf card-wrapper" id="calc-result-panel" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-top: var(--space-md);">
+          <table class="charter-table">
+            <thead>
+              <tr>
+                <th>安裝等級與類型</th>
+                <th>高度與面積標準</th>
+                <th>土地工務局 (DSSCU)</th>
+                <th>經科局 (DSEDT)</th>
+                <th class="num">最低保額 (每事故)</th>
+                <th class="num">年保費上限</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>第一級（大型／高空）</strong></td>
+                <td>高度 &gt; 20.5m；或靠牆 &gt; 15㎡；或伸出 &gt; 5㎡</td>
+                <td>須取得工程准照</td>
+                <td>申請許可（20日補正・3日決定）</td>
+                <td class="num">MOP 700,000</td>
+                <td class="num">MOP 2,000</td>
+              </tr>
+              <tr>
+                <td><strong>第二級（中高空）</strong></td>
+                <td>高度 9m–20.5m，且靠牆 5–15㎡ 或伸出 2–5㎡</td>
+                <td>預先通知＋註冊土木工程師責任書</td>
+                <td>安裝前 3 工作日登記（涉文遺則改許可）</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+              <tr>
+                <td><strong>第三級（一般預先通知）</strong></td>
+                <td>高度 9m–20.5m（靠牆 &lt; 5㎡／伸出 &lt; 2㎡）；或 &lt; 9m（靠牆 5–15㎡／伸出 2–5㎡）</td>
+                <td>預先通知（第 38/2022 號行政法規第 28 條）</td>
+                <td>安裝前 3 工作日登記（涉文遺則改許可）</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+              <tr>
+                <td><strong>第三級（簡化轉交）</strong></td>
+                <td>高度 &lt; 9m，且靠牆 &gt; 1 至 &lt; 5㎡ 或伸出 &gt; 1 至 &lt; 2㎡</td>
+                <td>交經科局文件後視為完成預先通知，由經科局轉交存檔</td>
+                <td>安裝前 3 工作日登記（涉文遺則改許可）</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+              <tr>
+                <td><strong>第四級（全面豁免）</strong></td>
+                <td>高度 &lt; 9m，且面積 ≤ 1㎡（靠牆或伸出）</td>
+                <td>豁免工程准照及預先通知</td>
+                <td>免登記及許可（惟涉文遺須文化局意見者仍須申請許可）</td>
+                <td class="num">無強制要求</td>
+                <td class="num">—</td>
+              </tr>
+              <tr>
+                <td><strong>投影廣告（特別類）</strong></td>
+                <td>透過投影設備投射影像（第 29 條（二）項）</td>
+                <td>不適用工程准照</td>
+                <td>安裝前 3 工作日登記</td>
+                <td class="num">MOP 300,000</td>
+                <td class="num">MOP 1,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-leaf">
+          <p class="callout-title">安全維護、投保保障與依職權移除（第 26、31、35、36 條及施行細則第 9–11 條）</p>
+          <p class="callout-text">獲發許可或登記實體須保持廣告物清潔美觀及安全，並在熱帶氣旋、暴雨等惡劣天氣前採取措施臨時移除或穩固；若未獲許可或登記即安裝，或對公共安全構成即時危險，經科局得依職權直接移除並透過稅務執行程序強制追討費用。如商戶向至少三間保險公司投保遭拒，可向澳門金融管理局（AMCM）申請訂定特別條件指定承保（無中介人佣金）。</p>
+        </div>
+      </section>
+
+      <!-- Section 4: Enforcement, Penalties & Advertência -->
+      <section id="sec-enforcement" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">第五章 · 第 37 至 52 條</span>
+          <h2>執法彈性與罰則結構：「先勸誡、後處罰」及三級罰款比較</h2>
+        </div>
+
+        <p class="prose">新法在強化執法工具（第 39 條保全措施最長六個月並可延長六個月；第 42 條附加處罰包括停業一至十二個月及自費於中葡文報章公開處罰決定）的同時，於第 50 條引入具務實彈性的<strong>勸誡制度</strong>：針對可予補正、未對公共利益或消費者造成嚴重損害、且過去一年內未曾因相同違法受罰或獲勸誡歸檔的指定條文違規，監察實體可先發勸誡並限期補正；依期補正即予歸檔，免受罰款。</p>
+
+        <div class="chart-panel">
+          <div class="chart-header">
+            <div>
+              <h3 style="margin: 0;">行政罰款上下限對比（澳門元 MOP）</h3>
+              <p class="field-hint" id="penalty-mode-desc">顯示第 41 條標準故意違法之法定罰款幅度（橫條代表最低至最高罰款區間）</p>
+            </div>
+            <div class="choice-row" role="group" aria-label="罰款加減情境切換">
+              <button type="button" class="btn btn-choice is-selected" data-pmode="standard" onclick="setPenaltyMode('standard')">標準故意</button>
+              <button type="button" class="btn btn-choice" data-pmode="negligence" onclick="setPenaltyMode('negligence')">過失違法（上下限減半）</button>
+              <button type="button" class="btn btn-choice" data-pmode="recidivism" onclick="setPenaltyMode('recidivism')">累犯（下限提高 1/4）</button>
+            </div>
+          </div>
+
+          <div class="chart-box">
+            <canvas id="penalty-chart" aria-label="各類違法行為罰款上下限橫條圖"></canvas>
+          </div>
+        </div>
+
+        <div class="rule-columns">
+          <div class="detail-leaf">
+            <p class="rule-group-title">適用第 50 條「先勸誡、後處罰」的違規範圍</p>
+            <ul class="clean-list">
+              <li>第 6 條第 1、3–5 款（一般真實性、促銷條款、數據出處）</li>
+              <li>第 7 條第 1 款（誤導性廣告）及第 10 條第 1 款（比較廣告要件）</li>
+              <li>第 9 條第 1、3 款（未成年人保護與參與演出限制）</li>
+              <li>第 11 條（代言人）、第 12 條（互聯網平台）、第 13 條第 2 款（醫療人員直播限制）</li>
+              <li>第 15 至 17 條（醫療器械、保健品/奶粉、車輛廣告）</li>
+              <li>第 18 條第 2 至 4 款（房地產廣告必要資訊及圖片位置準確性）</li>
+            </ul>
+          </div>
+
+          <div class="detail-leaf">
+            <p class="rule-group-title">不適用勸誡（直接進入控訴程序）的核心條文</p>
+            <ul class="clean-list">
+              <li>第 4 條（違反公共秩序或善良風俗）</li>
+              <li>第 5 條（不具可識別性或使用潛意識／隱藏技巧）</li>
+              <li>第 8 條第 1 款（11 類受禁止內容，含國家安全、歧視、侵權肖像等）</li>
+              <li>第 14 條（酒精飲料廣告禁令及三語警語缺失）</li>
+              <li>第 19 條第 1 款（違規博彩廣告）及第 20 條（未獲許之武器廣告）</li>
+              <li>第 24、26、29、31 條（未獲許可／登記安裝招牌及安全義務違規）</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Transition & Compliance Checklist -->
+      <section id="sec-transition" class="section-block">
+        <div class="section-head">
+          <span class="section-kicker">第六章 · 第 53 條及施行細則第 24 條</span>
+          <h2>二零二七年一月一日銜接時間表與商戶自查清單</h2>
+        </div>
+
+        <p class="prose">新法生效前已合法取得的准照與保單均設有平穩過渡機制，惟保證金退回設有兩年期限，商戶亦應在十二月下旬前完成宣傳物料、直播合作協議及招牌保單的盤點。</p>
+
+        <div class="table-wrap">
+          <table class="charter-table">
+            <thead>
+              <tr>
+                <th>過渡事項</th>
+                <th>法律銜接處理</th>
+                <th>權責部門與時限</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>2026年12月31日仍有效的舊廣告准照</strong></td>
+                <td>視為已依新法取得許可或登記，<strong>免交</strong>工程准照、預先通知或土木工程師責任書；若屬新法豁免項目則舊照失效。</td>
+                <td>由市政署移交經科局接管卷宗（第 53 條第 2–3 款）</td>
+              </tr>
+              <tr>
+                <td><strong>生效日仍待決的廣告安裝申請</strong></td>
+                <td>市政署編號簡簽後移交經科局，按新法續行許可或登記程序；無須許可登記者予以歸檔。</td>
+                <td>市政署 → 經科局（第 53 條第 4 款）</td>
+              </tr>
+              <tr>
+                <td><strong>生效日仍待決的處罰及清拆程序</strong></td>
+                <td>繼續適用舊第 7/89/M 號法律及《公共地方總規章》，由市政署作出決定及執行。</td>
+                <td>結案及執行後 <strong>10 個工作日</strong> 內移交經科局（第 53 條第 5–6 款）</td>
+              </tr>
+              <tr>
+                <td><strong>舊廣告准照保證金退回</strong></td>
+                <td>原准照持有人有權申請退回；逾期未申請者款項歸市政署所有。</td>
+                <td>向市政署申請，期限為生效日起 <strong>2 年內</strong>（第 53 條第 7 款）</td>
+              </tr>
+              <tr>
+                <td><strong>已購買的舊民事責任保險</strong></td>
+                <td>按第 168/96/M 號訓令訂立之保單繼續有效並適用舊訓令，直至合同期滿；續期時須轉用新法保額（30萬／70萬）。</td>
+                <td>有效期屆滿為止（施行細則第 24 條）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="checklist-card" id="compliance-checklist">
+          <div class="checklist-toolbar">
+            <div>
+              <h3 style="margin: 0;">二零二七新制合規自查清單</h3>
+              <p class="field-hint" id="checklist-status-line">勾選項目將自動保存；目前尚未勾選任何項目，請依業務需要逐項核對。</p>
+            </div>
+            <div class="choice-row">
+              <button type="button" class="btn btn-primary" onclick="exportChecklist()">匯出檢查紀錄 (.txt)</button>
+              <button type="button" class="btn btn-secondary" id="reset-checklist-btn" onclick="resetChecklist(this)">重設清單</button>
+            </div>
+          </div>
+
+          <div class="checklist-items" id="checklist-container">
+            <!-- Populated by JS -->
+          </div>
+          <p class="inline-status" id="checklist-feedback" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="source-footer">
+    <p style="margin: 0;">資料來源：澳門特別行政區《第 7/2026 號法律〈廣告法〉》（2026 年 5 月 11 日《澳門特別行政區公報》第一組第 19 期）及《第 36/2026 號行政法規〈廣告法施行細則〉》（2026 年 11 月 30 日《澳門特別行政區公報》第一組第 48 期）。本互動指南僅供條文研讀與實務合規盤點參考，具體個案申請請依經科局電子平台及各監察實體公佈之技術指引為準。</p>
+  </footer>
+
+  <api-shim></api-shim>
+  <script>
+    const ROLE_DATA = {
+      advertiser: {
+        name: `廣告主（Anunciante）`,
+        article: `第 3 條（四）項、第 40 條、第 41 條第 1 款`,
+        tag: `連帶民事責任主體`,
+        tagClass: `stamp-tag--navy`,
+        fine: `MOP 2,000 – 100,000`,
+        obligations: [
+          `為推銷自身商品或服務，自行或委託他人設計、製作及發佈廣告的實體。`,
+          `對廣告內容的合法性、可識別性、真實性（含促銷條件與統計出處）負首要義務。`,
+          `就比較廣告中所陳述的事實及資料準確性負舉證責任（第 10 條第 2 款）。`,
+          `應監察實體要求，須於指定期間內提供真實性實證及利害關係人肖像同意證明。`
+        ],
+        risks: [
+          `一般違規（可識別性、真實性、代言規範、房地產/車輛細則）：MOP 2,000 – 50,000。`,
+          `中度違規（誤導性、未成年人、酒類/醫療器械/保健品、博彩/武器、保險/安裝義務）：MOP 5,000 – 80,000。`,
+          `嚴重違規（違反公序良俗、11 類受禁止內容、無許可安裝廣告物）：MOP 20,000 – 100,000。`,
+          `與經營者及發佈者對違法廣告造成的第三人損害負連帶民事責任（無過錯可免責）。`
+        ]
+      },
+      operator: {
+        name: `廣告經營者（Operador de publicidade）`,
+        article: `第 3 條（五）項、第 40 條、第 41 條第 2 款`,
+        tag: `連帶民事責任主體`,
+        tagClass: `stamp-tag--navy`,
+        fine: `MOP 2,000 – 100,000`,
+        obligations: [
+          `接受廣告主委託，提供廣告設計、製作及代理服務的專業機構或人員。`,
+          `在設計製作階段把關內容合規，避免使用潛意識隱藏技巧或未獲授權的肖像名稱。`,
+          `可作為申請或登記實體向經科局辦理廣告物安裝手續並購買民事責任保險（第 25、30 條）。`,
+          `須協助監察實體提供資料及非正式語文廣告的中文或葡文譯本（註冊商標／商號除外）。`
+        ],
+        risks: [
+          `罰款分級與廣告主完全相同（MOP 2,000–50,000 / 5,000–80,000 / 20,000–100,000）。`,
+          `與廣告主、發佈者承擔連帶民事責任（第 40 條）。`,
+          `情節嚴重者可被科處「禁止經營廣告業務或從事廣告職業 1 個月至 1 年」的附加處罰。`
+        ]
+      },
+      divulgador: {
+        name: `廣告發佈者（Divulgador de publicidade）`,
+        article: `第 3 條（六）項、第 40 條、第 41 條第 3 款`,
+        tag: `連帶民事責任主體`,
+        tagClass: `stamp-tag--navy`,
+        fine: `MOP 2,000 – 100,000`,
+        obligations: [
+          `為廣告主或其委託的廣告經營者發佈廣告的媒體、渠道或承辦實體。`,
+          `把關可識別性（第 5 條），並須應監察實體要求提供外語廣告的正式語文譯文。`,
+          `發佈酒類、博彩、武器等特殊廣告或辦理招牌安裝時，須核驗事前許可或報備文件。`
+        ],
+        risks: [
+          `違反第 5 條可識別性或未提供譯文：MOP 2,000 – 50,000。`,
+          `違反酒類、博彩、武器、保險、未登記安裝或安全維護義務：MOP 5,000 – 80,000。`,
+          `違反第 4 條合法性、第 8 條受禁止廣告或第 24 條無許可安裝：MOP 20,000 – 100,000。`,
+          `對違法廣告造成的第三人損害與廣告主及經營者負連帶民事責任。`
+        ]
+      },
+      ambassador: {
+        name: `廣告代言人（Embaixador publicitário）`,
+        article: `第 3 條（七）項、第 11 條、第 41 條第 4 款`,
+        tag: `須「先用後代」`,
+        tagClass: `stamp-tag--warning`,
+        fine: `MOP 2,000 – 50,000`,
+        obligations: [
+          `以自己名義或形象對商品或服務作推薦及證明；須基於事實及可核實依據（第 11 條第 1 款）。`,
+          `「先用後代」原則：須曾使用該商品或服務方可代言；若因性別、身體狀況或商品特性不能／不宜使用者，僅可引述曾使用者經歷評價或陳述資訊。`,
+          `若不具備商品所要求的專業知識、資格或認證，僅可引述具專業實體的資訊或陳述。`,
+          `未成年人僅在未損害其身心健康、安全或形象下，方可擔任代言人（第 9 條第 3 款）。`
+        ],
+        risks: [
+          `絕對禁止醫療機構或醫療人員擔任醫療服務、藥物、醫療器械、保健產品或奶粉的廣告代言人（第 11 條第 2 款）。`,
+          `違反相關內容規範或代言義務，個人或機構可被科 MOP 2,000 – 50,000 罰款，且不免除其他法律責任。`
+        ]
+      },
+      livestream: {
+        name: `直播行銷人員（Profissional de live streaming marketing）`,
+        article: `第 3 條（八）項、第 13 條、第 41 條第 5 款`,
+        tag: `線上直播專條`,
+        tagClass: `stamp-tag--warning`,
+        fine: `MOP 2,000 – 50,000`,
+        obligations: [
+          `透過互聯網線上直播方式，以自己或委託人名義推銷商品或服務的實體。`,
+          `直播帶貨過程全程受《廣告法》規範，須遵守可識別性、真實性（包含促銷限量、附加費及限制條款）、未成年人保護及比較廣告等規定。`,
+          `須配合監察實體檢查，並於指定期限內提交能證明直播陳述屬實的資料（第 6 條第 6 款）。`
+        ],
+        risks: [
+          `禁止醫療人員以直播行銷人員身份推廣醫療服務、藥物、醫療器械、保健產品或奶粉（第 13 條第 2 款）。`,
+          `違規推廣酒類、博彩、武器、誤導性陳述或醫療禁令，科 MOP 2,000 – 50,000 罰款，並可被禁止參與廣告活動 1 個月至 1 年。`
+        ]
+      },
+      platform: {
+        name: `互聯網平台的經營者或管理者`,
+        article: `第 3 條（三）項、第 12 條、第 41 條第 6 款`,
+        tag: `彈窗即關＋違法舉報`,
+        tagClass: `stamp-tag--positive`,
+        fine: `MOP 2,000 – 50,000`,
+        obligations: [
+          `確保使用者對澳門互聯網平台的正常使用，不得以廣告干擾正常瀏覽權限（第 12 條第 1 款）。`,
+          `「一鍵即關」義務：自動彈出或疊加於瀏覽內容上的廣告，須可被立即關閉、中斷或暫停播放，尤其不須完成倒數計時即可關閉（第 12 條第 2 款）。`,
+          `知悉平台被用於傳播違法廣告時，負有限制或暫停繼續傳播並向監察實體舉報的責任（第 12 條第 3 款）。`
+        ],
+        risks: [
+          `違反第 12 條任何一項義務，對平台經營者或管理者科 MOP 2,000 – 50,000 罰款。`,
+          `適用第 50 條「勸誡」機制：可補正且情節輕微者，監察實體可先予勸誡限期改善。`
+        ]
+      }
+    };
+
+    const SECTOR_DATA = {
+      alcohol: {
+        name: `酒精飲料廣告`,
+        article: `第 14 條（另廢止第 6/2023 號法律第 27 條）`,
+        authority: `衛生局（Serviços de Saúde）`,
+        procedure: `無須事前報備，但強制加註三語警語`,
+        tagClass: `stamp-tag--error`,
+        rules: [
+          `嚴禁在教育場所及供未成年人參與的文化、體育、康樂或同類活動場所宣傳或發佈廣告及其註冊商標（第 14 條第 3 款）。`,
+          `7 項禁區：不得以未成年人為主對象或誘使飲用；不得誘使過度飲用；不得貶損非飲用者；不得暗示飲酒為成功、社會成就或特殊能力象徵；不得暗示具治療、振奮或鎮靜功效；不得與健康或駕駛車輛建立正面關聯；不得對酒精含量給予正面評價。`
+        ],
+        exceptions: [
+          `三語警語僅適用於「酒精濃度在 1.2% 以上」的飲料廣告（第 14 條第 2 款）。`,
+          `違法者可科 MOP 5,000 – 80,000（廣告主/經營者/發佈者）或 MOP 2,000 – 50,000（代言人/直播主），且不適用第 50 條勸誡機制。`
+        ],
+        warningBox: `過量飲酒危害健康 / CONSUMIR BEBIDAS ALCOÓLICAS EM EXCESSO PREJUDICA A SAÚDE / EXCESSIVE DRINKING OF ALCOHOLIC BEVERAGES IS HARMFUL TO HEALTH\n禁止向未滿十八歲人士銷售或提供酒精飲料 / A VENDA OU DISPONIBILIZAÇÃO DE BEBIDAS ALCOÓLICAS A MENORES DE 18 ANOS É PROIBIDA / THE SALE OR SUPPLY OF ALCOHOLIC BEVERAGES TO ANYONE UNDER THE AGE OF 18 IS PROHIBITED`
+      },
+      medical_device: {
+        name: `醫療器械廣告`,
+        article: `第 15 條、施行細則第 21 至 23 條`,
+        authority: `藥物監督管理局（ISAF）`,
+        procedure: `發佈日前至少 5 個工作日向藥監局報備`,
+        tagClass: `stamp-tag--warning`,
+        rules: [
+          `事前報備時須附同專用表格、主體證明文件、廣告式樣、商品包裝/標籤/說明書，以及音頻或視頻電子檔及文字稿（施行細則第 22 條）。`,
+          `藥監局提供報備前「預先諮詢服務」，收到文件後發出記載日期及編號的回執。`,
+          `禁止保證功效或安全性；禁止聲稱或暗示為保障健康所必需；禁止醫療機構/人員代言或直播推廣。`
+        ],
+        exceptions: [
+          `禁止與藥物進行比較，但「廣告以執業醫療人員為對象者」除外（第 15 條第 2 款（三）項）。`,
+          `違反第 15 條適用第 50 條勸誡機制（首次可補正違規可先勸誡改善）。`
+        ],
+        warningBox: null
+      },
+      supplement: {
+        name: `保健產品及奶粉廣告`,
+        article: `第 3 條（九）項、第 16 條、施行細則第 21 至 23 條`,
+        authority: `藥物監督管理局（ISAF）`,
+        procedure: `發佈日前至少 5 個工作日向藥監局報備`,
+        tagClass: `stamp-tag--warning`,
+        rules: [
+          `「保健產品」定義為適用於特定人群、有助調節機體功能或對健康有好處、不以治療或預防疾病為目的之製劑。`,
+          `保健產品及奶粉廣告均須至少提前 5 個工作日向藥監局報備，並提交包裝標籤及影音文字稿等資料。`,
+          `保健產品廣告禁止：功效或安全性保證、涉及疾病預防或治療功能、聲稱或暗示為保障健康所必需、與藥物作比較。`,
+          `禁止醫療機構或醫療人員擔任代言人或以直播行銷人員身份推廣保健產品或奶粉。`
+        ],
+        exceptions: [
+          `適用第 50 條勸誡機制，並可於報備前向藥監局申請預先諮詢。`
+        ],
+        warningBox: `保健產品廣告強制標示字句：\n「本產品不能代替藥物」（葡文：«Este produto não substitui medicamentos»）`
+      },
+      medicine: {
+        name: `藥品廣告及展銷會新規`,
+        article: `第 59 至 62 條（修訂第 11/2021 號法律、第 58/90/M 及 30/95/M 號法令）`,
+        authority: `藥物監督管理局（ISAF）`,
+        procedure: `一般藥品廣告預先許可（有效期 5 年）；展銷活動前至少 5 工作日報備`,
+        tagClass: `stamp-tag--navy`,
+        rules: [
+          `藥品廣告取決於藥監局局長預先許可（有效期 5 年），並須標明閱讀外包裝/說明書及諮詢醫生的忠告，以及廣告有效期及許可編號。`,
+          `《廣告法》一般規定經必要配合後亦適用於藥品廣告（第 30/95/M 號法令第 16 條）。`,
+          `同步為第 30/95/M 號法令增設第 12-A 條「勸誡」制度。`
+        ],
+        exceptions: [
+          `展銷/展覽會/學術會議例外：於特定舉辦期間在活動場所內作藥品宣傳，提前至少 5 個工作日向藥監局報備即可。`,
+          `澳門或橫琴粵澳深度合作區製造的外用非處方中成藥或西藥：澳門註冊/登記持有人即使未取得中藥房准照，亦可在展銷/展覽期間及場所內宣傳並向公眾出售（須提前至少 5 工作日向藥監局報備）。`
+        ],
+        warningBox: null
+      },
+      realestate: {
+        name: `房地產廣告`,
+        article: `第 18 條`,
+        authority: `經濟及科技發展局（DSEDT）`,
+        procedure: `無須事前報備，但強制揭露法定項目`,
+        tagClass: `stamp-tag--navy`,
+        rules: [
+          `涵蓋住宅、工業、商業、服務業、寫字樓、酒店及在建樓宇（樓花），包括獨立單位及車位。`,
+          `出售澳門境內房地產：須列明倘有的房地產名稱；由房地產中介人或經紀宣傳者，必須標明中介人名稱及准照編號。`,
+          `出售澳門境外房地產：除上述資料外，須額外列明交付期及出售條件、用途、物業識別資料、倘有的銷售許可證明編號及建築公司名稱。`,
+          `廣告展示的圖片及圖畫須正確反映房地產座落地點，禁止使用誤導性視覺效果。`
+        ],
+        exceptions: [
+          `違反第 18 條第 2 至 4 款對廣告主/經營者科 MOP 2,000 – 50,000 罰款，且適用第 50 條「先勸誡」機制。`
+        ],
+        warningBox: null
+      },
+      vehicle: {
+        name: `車輛廣告`,
+        article: `第 3 條（十）項、第 17 條`,
+        authority: `經濟及科技發展局（DSEDT）`,
+        procedure: `須符合第 3/2007 號法律《道路交通法》`,
+        tagClass: `stamp-tag--navy`,
+        rules: [
+          `不得呈現可能危及駕駛者或第三人人身安全，或慫恿對環境造成實際損害的車輛使用情況。`,
+          `禁止呈現違反《道路交通法》的駕駛行為，尤其超速、危險操作、不使用安全配備、不遵守交通信號或不顧及行人。`
+        ],
+        exceptions: [
+          `違反第 17 條對廣告主/經營者科 MOP 2,000 – 50,000 罰款，並適用第 50 條「勸誡」機制。`
+        ],
+        warningBox: null
+      },
+      gaming_arms: {
+        name: `博彩廣告與武器廣告`,
+        article: `第 19 條（博彩）、第 20 條（武器及相關物品）`,
+        authority: `經科局（博彩，聽取博監局意見）／治安警察局（武器）`,
+        procedure: `博彩原則全面禁止（僅 3 類場所例外）；武器須治安警許可`,
+        tagClass: `stamp-tag--error`,
+        rules: [
+          `博彩廣告原則上禁止以任何方式發佈，例外僅限：(1) 獲批承批公司在其營運博彩場所及經批准官方網站；(2) 幸運博彩承批公司在娛樂場幸運博彩區內；(3) 與博彩機、設備及系統有關的會議及展覽活動。`,
+          `武器及相關物品廣告必須取得治安警察局（CPSP）許可，且僅可在獲許可的交易會/同類活動場所，或射擊體育比賽場所內進行宣傳。`
+        ],
+        exceptions: [
+          `違反博彩或武器廣告規定，對廣告主、經營者及發佈者科 MOP 5,000 – 80,000 罰款，對代言人及直播主科 MOP 2,000 – 50,000 罰款，且不適用第 50 條勸誡機制。`
+        ],
+        warningBox: null
+      }
+    };
+
+    const CHECKLIST_ITEMS = [
+      {
+        id: `chk_1`,
+        tag: `數位與內容`,
+        title: `檢視所有網文、軟廣及短影音「可識別性」`,
+        desc: `確認商業推廣均明確標示廣告性質，移除隱藏式或潛意識推廣手法（第 5 條）。`
+      },
+      {
+        id: `chk_2`,
+        tag: `促銷與數據`,
+        title: `補全促銷活動條款與統計資料出處`,
+        desc: `促銷文案須註明期限、限量、參與方式、必要附加費及限制條款；引述研究或統計須標明出處並備妥證明（第 6 條）。`
+      },
+      {
+        id: `chk_3`,
+        tag: `代言與直播`,
+        title: `核實 KOL 代言人與直播主「先用後代」及醫療禁令`,
+        desc: `留存代言人曾使用產品的紀錄；確保醫療機構與醫療人員不涉入醫療服務、藥物、醫療器械、保健品或奶粉代言及直播（第 11、13 條）。`
+      },
+      {
+        id: `chk_4`,
+        tag: `互聯網平台`,
+        title: `調整網頁及 App 彈窗廣告為「無須倒數即可關閉」`,
+        desc: `確保澳門平台所有自動彈出或疊加廣告可即時關閉、中斷或暫停，並建立違法廣告下架與舉報流程（第 12 條）。`
+      },
+      {
+        id: `chk_5`,
+        tag: `酒類與保健`,
+        title: `酒精飲料（>1.2%）加上三語警語；保健品加上「不能代替藥物」`,
+        desc: `同時檢查醫療器械、保健品及奶粉廣告是否已預留發佈前至少 5 個工作日向藥監局報備（第 14–16 條）。`
+      },
+      {
+        id: `chk_6`,
+        tag: `房地產與特殊`,
+        title: `房地產廣告補齊中介准照編號及境外樓盤必要資訊`,
+        desc: `核實澳門及境外樓盤銷售廣告欄位及位置圖片真實性；檢視博彩或武器推廣是否落入法定例外場所（第 18–20 條）。`
+      },
+      {
+        id: `chk_7`,
+        tag: `實體招牌`,
+        title: `丈量現有及擬裝招牌的道路垂直距離與展示面積`,
+        desc: `連同僅標示店名／商標的招牌一併盤點，判斷屬第 1 至 4 級何種程序及是否涉文遺區室外位置（第 21、23–29 條）。`
+      },
+      {
+        id: `chk_8`,
+        tag: `保險銜接`,
+        title: `核對廣告物民事責任保單保額與續期安排`,
+        desc: `舊保單繼續有效至期滿；新申請、登記或續期時須符合每宗事故 MOP 30 萬或 70 萬最低保額（施行細則第 7、24 條）。`
+      },
+      {
+        id: `chk_9`,
+        tag: `電子平台`,
+        title: `準備商業登記、設計草稿及現場照片以對接經科局電子平台`,
+        desc: `提前備齊申請人／代理人證明文件、廣告式樣草稿及安裝地點照片（施行細則第 2、12、16 條）。`
+      },
+      {
+        id: `chk_10`,
+        tag: `舊照過渡`,
+        title: `盤點 2026 年 12 月 31 日有效舊准照並規劃保證金退回`,
+        desc: `舊准照保證金須於 2027 年 1 月 1 日起兩年內向市政署申請退回，避免逾期充公（第 53 條第 7 款）。`
+      }
+    ];
+
+    let appState = {
+      selectedRole: `advertiser`,
+      selectedSector: `alcohol`,
+      penaltyMode: `standard`,
+      checkedIds: []
+    };
+
+    let penaltyChartInstance = null;
+
+    function formatCurrency(val) {
+      return `MOP ${Number(val).toLocaleString(`en-US`)}`;
+    }
+
+    function selectRole(roleKey) {
+      if (!ROLE_DATA[roleKey]) return;
+      appState.selectedRole = roleKey;
+
+      const btns = document.querySelectorAll(`[data-role]`);
+      btns.forEach((btn) => {
+        const active = btn.dataset.role === roleKey;
+        btn.classList.toggle(`is-selected`, active);
+        btn.setAttribute(`aria-selected`, active ? `true` : `false`);
+      });
+
+      const data = ROLE_DATA[roleKey];
+      const panel = document.getElementById(`role-detail-panel`);
+      if (panel) {
+        const obligationsHtml = data.obligations.map((item) => `<li>${item}</li>`).join(``);
+        const risksHtml = data.risks.map((item) => `<li>${item}</li>`).join(``);
+        panel.innerHTML = `
+          <div class="detail-header">
+            <div>
+              <h3 class="detail-title">${data.name}</h3>
+              <p class="detail-subtitle">條文依據：${data.article}</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-xs); align-items: center;">
+              <span class="stamp-tag ${data.tagClass}">${data.tag}</span>
+              <span class="stamp-tag">罰款區間：${data.fine}</span>
+            </div>
+          </div>
+          <div class="rule-columns">
+            <div>
+              <p class="rule-group-title">核心法定義務</p>
+              <ul class="clean-list">${obligationsHtml}</ul>
+            </div>
+            <div>
+              <p class="rule-group-title">罰則與法律責任</p>
+              <ul class="clean-list">${risksHtml}</ul>
+            </div>
+          </div>
+        `;
+      }
+      persistState();
+    }
+
+    function selectSector(sectorKey) {
+      if (!SECTOR_DATA[sectorKey]) return;
+      appState.selectedSector = sectorKey;
+
+      const btns = document.querySelectorAll(`[data-sector]`);
+      btns.forEach((btn) => {
+        const active = btn.dataset.sector === sectorKey;
+        btn.classList.toggle(`is-selected`, active);
+        btn.setAttribute(`aria-selected`, active ? `true` : `false`);
+      });
+
+      const data = SECTOR_DATA[sectorKey];
+      const panel = document.getElementById(`sector-detail-panel`);
+      if (panel) {
+        const rulesHtml = data.rules.map((item) => `<li>${item}</li>`).join(``);
+        const exceptionsHtml = data.exceptions.map((item) => `<li>${item}</li>`).join(``);
+        const warningHtml = data.warningBox
+          ? `<div class="callout-leaf callout-leaf--error">
+               <p class="callout-title">法定強制標示警語（必須清晰展示）</p>
+               <p class="callout-text">${data.warningBox}</p>
+             </div>`
+          : ``;
+
+        panel.innerHTML = `
+          <div class="detail-header">
+            <div>
+              <h3 class="detail-title">${data.name}</h3>
+              <p class="detail-subtitle">${data.article} · 監察實體：<strong>${data.authority}</strong></p>
+            </div>
+            <span class="stamp-tag ${data.tagClass}">${data.procedure}</span>
+          </div>
+          ${warningHtml}
+          <div class="rule-columns">
+            <div>
+              <p class="rule-group-title">專項規範與禁止事項</p>
+              <ul class="clean-list">${rulesHtml}</ul>
+            </div>
+            <div>
+              <p class="rule-group-title">例外、報備與執法銜接</p>
+              <ul class="clean-list">${exceptionsHtml}</ul>
+            </div>
+          </div>
+        `;
+      }
+      persistState();
+    }
+
+    function syncHeightFromSlider(val) {
+      const numEl = document.getElementById(`calc-height-num`);
+      if (numEl) numEl.value = val;
+      updateSignageCalc();
+    }
+
+    function syncHeightFromNumber(val) {
+      const sliderEl = document.getElementById(`calc-height-slider`);
+      const parsed = parseFloat(val);
+      if (sliderEl && !Number.isNaN(parsed)) {
+        sliderEl.value = Math.min(35, Math.max(1, parsed));
+      }
+      updateSignageCalc();
+    }
+
+    function syncAreaFromSlider(val) {
+      const numEl = document.getElementById(`calc-area-num`);
+      if (numEl) numEl.value = val;
+      updateSignageCalc();
+    }
+
+    function syncAreaFromNumber(val) {
+      const sliderEl = document.getElementById(`calc-area-slider`);
+      const parsed = parseFloat(val);
+      if (sliderEl && !Number.isNaN(parsed)) {
+        sliderEl.value = Math.min(30, Math.max(0.2, parsed));
+      }
+      updateSignageCalc();
+    }
+
+    function applySignagePreset(presetKey) {
+      const mountEl = document.getElementById(`calc-mount-type`);
+      const hSlider = document.getElementById(`calc-height-slider`);
+      const hNum = document.getElementById(`calc-height-num`);
+      const aSlider = document.getElementById(`calc-area-slider`);
+      const aNum = document.getElementById(`calc-area-num`);
+      const herEl = document.getElementById(`calc-heritage`);
+      const durEl = document.getElementById(`calc-duration`);
+
+      if (!mountEl || !hSlider || !hNum || !aSlider || !aNum || !herEl || !durEl) return;
+
+      if (presetKey === `shop`) {
+        mountEl.value = `wall`;
+        hSlider.value = 4; hNum.value = 4;
+        aSlider.value = 2.5; aNum.value = 2.5;
+        herEl.checked = false;
+        durEl.value = `1`;
+      } else if (presetKey === `mini`) {
+        mountEl.value = `wall`;
+        hSlider.value = 3; hNum.value = 3;
+        aSlider.value = 0.8; aNum.value = 0.8;
+        herEl.checked = false;
+        durEl.value = `1`;
+      } else if (presetKey === `tower`) {
+        mountEl.value = `wall`;
+        hSlider.value = 25; hNum.value = 25;
+        aSlider.value = 18; aNum.value = 18;
+        herEl.checked = false;
+        durEl.value = `1`;
+      } else if (presetKey === `heritage`) {
+        mountEl.value = `suspended`;
+        hSlider.value = 6; hNum.value = 6;
+        aSlider.value = 1.5; aNum.value = 1.5;
+        herEl.checked = true;
+        durEl.value = `1`;
+      } else if (presetKey === `projection`) {
+        mountEl.value = `projection`;
+        herEl.checked = false;
+        durEl.value = `0.4`;
+      }
+      updateSignageCalc();
+    }
+
+    function updateSignageCalc() {
+      const mountEl = document.getElementById(`calc-mount-type`);
+      const hNum = document.getElementById(`calc-height-num`);
+      const aNum = document.getElementById(`calc-area-num`);
+      const herEl = document.getElementById(`calc-heritage`);
+      const durEl = document.getElementById(`calc-duration`);
+      const hGroup = document.getElementById(`calc-height-group`);
+      const aGroup = document.getElementById(`calc-area-group`);
+      const areaHint = document.getElementById(`calc-area-hint`);
+      const panel = document.getElementById(`calc-result-panel`);
+
+      if (!mountEl || !hNum || !aNum || !herEl || !durEl || !panel) return;
+
+      const mount = mountEl.value;
+      const height = Math.max(0.1, parseFloat(hNum.value) || 0.1);
+      const area = Math.max(0.1, parseFloat(aNum.value) || 0.1);
+      const isHeritage = herEl.checked;
+      const durationFactor = parseFloat(durEl.value) || 1;
+
+      if (hGroup && aGroup) {
+        const isProj = mount === `projection`;
+        hGroup.style.display = isProj ? `none` : `flex`;
+        aGroup.style.display = isProj ? `none` : `flex`;
+      }
+      if (areaHint) {
+        areaHint.textContent = mount === `suspended`
+          ? `伸出式關鍵門檻：1 ㎡、2 ㎡、5 ㎡`
+          : `靠牆式關鍵門檻：1 ㎡、5 ㎡、15 ㎡`;
+      }
+
+      let tierTitle = ``;
+      let tierTag = ``;
+      let tagClass = `stamp-tag--navy`;
+      let dsscuRule = ``;
+      let dsedtRule = ``;
+      let insuranceMin = 0;
+      let annualCap = 0;
+      let notes = [];
+
+      if (mount === `projection`) {
+        tierTitle = `投影影像廣告（第 29 條（二）項）`;
+        tierTag = isHeritage ? `須經科局許可` : `須經科局登記`;
+        tagClass = isHeritage ? `stamp-tag--warning` : `stamp-tag--navy`;
+        dsscuRule = `不適用工程准照及預先通知`;
+        dsedtRule = isHeritage
+          ? `涉文遺局具約束力意見，須改向經科局申請許可（20 工作日補正・意見齊備後 3 工作日決定）`
+          : `安裝前至少 3 個工作日向經科局登記（10 工作日補正・文件齊備後 3 工作日發證）`;
+        insuranceMin = 300000;
+        annualCap = 1000;
+        notes.push(`即使投影廣告不涉及牆體施工，第 22 條第 1 款（二）項仍強制要求購買民事責任保險。`);
+      } else {
+        const isWall = mount === `wall`;
+        const t1Area = isWall ? area > 15 : area > 5;
+        const t2Area = isWall ? (area >= 5 && area <= 15) : (area >= 2 && area <= 5);
+        const t3SmallArea = isWall ? (area > 1 && area < 5) : (area > 1 && area < 2);
+        const isTiny = area <= 1;
+
+        if (height > 20.5 || t1Area) {
+          tierTitle = `第一級：大型或高空安裝（細則第 3 條第 1 款）`;
+          tierTag = `雙重事前審批`;
+          tagClass = `stamp-tag--error`;
+          dsscuRule = `須向土地工務局取得「工程准照」`;
+          dsedtRule = `須向經科局申請「許可」（20 工作日補正・部門意見齊備後 3 工作日決定）`;
+          insuranceMin = 700000;
+          annualCap = 2000;
+          notes.push(`須於申請許可時一併附同向工務局申請工程准照的文件或已發准照編號／副本（細則第 12 條第 2 款）。`);
+          if (isHeritage) {
+            notes.push(`因屬文化遺產保護範圍，將同時徵詢文化局具約束力意見。`);
+          }
+        } else if (height >= 9 && height <= 20.5 && t2Area) {
+          tierTitle = `第二級：中高空結構預先通知（細則第 3 條第 2 款）`;
+          tierTag = isHeritage ? `文遺區改走許可` : `登記制＋工程師簽證`;
+          tagClass = `stamp-tag--warning`;
+          dsscuRule = `豁免工程准照，須向工務局提交「預先通知＋註冊土木工程師責任書」`;
+          dsedtRule = isHeritage
+            ? `依第 24 條（二）項須改向經科局申請「許可」，並附同工務局預先通知及工程師責任書`
+            : `安裝前至少 3 個工作日向經科局「登記」（10 工作日補正・3 工作日發證）`;
+          insuranceMin = 300000;
+          annualCap = 1000;
+          notes.push(`註冊土木工程師須簽署責任書聲明負責結構設計及施工指導。`);
+        } else if (
+          (height >= 9 && height <= 20.5 && (t3SmallArea || isTiny)) ||
+          (height < 9 && t2Area)
+        ) {
+          tierTitle = `第三級：一般預先通知（細則第 3 條第 3 款）`;
+          tierTag = isHeritage ? `文遺區改走許可` : `預先通知＋登記`;
+          tagClass = `stamp-tag--navy`;
+          dsscuRule = `豁免工程准照，須按第 38/2022 號行政法規第 28 條向工務局提交「預先通知」`;
+          dsedtRule = isHeritage
+            ? `依第 24 條（二）項須改向經科局申請「許可」`
+            : `安裝前至少 3 個工作日向經科局「登記」（10 工作日補正・3 工作日發證）`;
+          insuranceMin = 300000;
+          annualCap = 1000;
+          notes.push(`毋須附同土木工程師責任書，但仍須依第 22 條強制購買民事責任保險。`);
+        } else if (height < 9 && t3SmallArea) {
+          tierTitle = `第三級（簡化程序）：低矮中型招牌（細則第 3 條第 3 款（二）（2）/（4））`;
+          tierTag = isHeritage ? `文遺區改走許可` : `經科局一步轉交`;
+          tagClass = `stamp-tag--positive`;
+          dsscuRule = `向經科局提交文件後「視為已完成工務局預先通知」，由經科局轉交工務局存檔（細則第 4 條第 2、3 款）`;
+          dsedtRule = isHeritage
+            ? `依第 24 條（二）項須改向經科局申請「許可」`
+            : `安裝前至少 3 個工作日向經科局「登記」（3 工作日發證）`;
+          insuranceMin = 300000;
+          annualCap = 1000;
+          notes.push(`小商戶門面常見尺寸可享「一站式」簡化通知，免於兩局往返遞交預先通知。`);
+        } else {
+          tierTitle = `第四級：小型低矮廣告物（細則第 3 條第 4 款）`;
+          tierTag = isHeritage ? `文遺例外仍須許可` : `雙重豁免`;
+          tagClass = isHeritage ? `stamp-tag--warning` : `stamp-tag--positive`;
+          dsscuRule = `豁免工程准照，亦無須提交預先通知`;
+          dsedtRule = isHeritage
+            ? `雖屬第 4 級尺寸，但因須獲文化局具約束力意見，依第 24 條（二）項仍須向經科局申請「許可」`
+            : `無須向經科局申請許可或作出登記`;
+          insuranceMin = 0;
+          annualCap = 0;
+          notes.push(
+            isHeritage
+              ? `請注意：第 22 條第 1 款未涵蓋第 23 條第 1 款（四）項，故法例並無強制投保要求，惟涉及公眾安全建議自行評估保障。`
+              : `只要維持清潔美觀及結構安全，9 米以下且面積 1 平方米或以內的招牌免辦准照、免登記及免強制保險。`
+          );
+        }
+      }
+
+      const periodCap = Math.round(annualCap * durationFactor);
+      const insuranceDisplay = insuranceMin > 0 ? formatCurrency(insuranceMin) : `無強制下限`;
+      const premiumDisplay = annualCap > 0
+        ? `本次投保上限 ${formatCurrency(periodCap)}（年保費上限 ${formatCurrency(annualCap)}）`
+        : `無強制投保要求`;
+
+      const notesHtml = notes.map((n) => `<li>${n}</li>`).join(``);
+
+      panel.innerHTML = `
+        <div class="detail-header">
+          <div>
+            <h3 class="detail-title">${tierTitle}</h3>
+            <p class="detail-subtitle">${mount === `projection` ? `投影影像廣告` : `${mount === `wall` ? `靠牆式` : `伸出式`} · 離地 ${height} 米 · 面積 ${area} 平方米`}${isHeritage ? ` · 含文遺意見要求` : ``}</p>
+          </div>
+          <span class="stamp-tag ${tagClass}">${tierTag}</span>
+        </div>
+
+        <div class="figure-grid">
+          <div class="figure-card">
+            <span class="figure-label">每起事故最低保額</span>
+            <span class="figure-value">${insuranceDisplay}</span>
+            <span class="figure-delta">${insuranceMin > 0 ? `須向獲澳門許可保險人投保` : `屬第 23 條第 1 款（四）項豁免`}</span>
+          </div>
+          <div class="figure-card">
+            <span class="figure-label">法定保費上限（按基本保額）</span>
+            <span class="figure-value">${annualCap > 0 ? formatCurrency(periodCap) : `—`}</span>
+            <span class="figure-delta">${premiumDisplay}</span>
+          </div>
+        </div>
+
+        <div class="summary-list">
+          <div class="summary-row">
+            <span class="summary-key">土地工務局 (DSSCU) 程序</span>
+            <span class="summary-val">${dsscuRule}</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-key">經科局 (DSEDT) 程序</span>
+            <span class="summary-val">${dsedtRule}</span>
+          </div>
+        </div>
+
+        <div>
+          <p class="rule-group-title">實務提示</p>
+          <ul class="clean-list">${notesHtml}</ul>
+        </div>
+      `;
+    }
+
+    function getPenaltyDataset(mode) {
+      const base = [
+        { label: `一般違規（廣告主／經營者／發佈者）`, min: 2000, max: 50000 },
+        { label: `代言人／直播主／平台／不配合監察`, min: 2000, max: 50000 },
+        { label: `中度違規（誤導、特殊行業、保險／登記）`, min: 5000, max: 80000 },
+        { label: `嚴重違規（公序良俗、受禁止、無許可安裝）`, min: 20000, max: 100000 }
+      ];
+      return base.map((row) => {
+        if (mode === `negligence`) {
+          return { label: row.label, min: row.min * 0.5, max: row.max * 0.5 };
+        }
+        if (mode === `recidivism`) {
+          return { label: row.label, min: Math.round(row.min * 1.25), max: row.max };
+        }
+        return row;
+      });
+    }
+
+    function setPenaltyMode(mode) {
+      appState.penaltyMode = mode;
+      const btns = document.querySelectorAll(`[data-pmode]`);
+      btns.forEach((btn) => {
+        btn.classList.toggle(`is-selected`, btn.dataset.pmode === mode);
+      });
+
+      const descEl = document.getElementById(`penalty-mode-desc`);
+      if (descEl) {
+        if (mode === `negligence`) {
+          descEl.textContent = `過失違法（第 43 條）：所有罰款的最低下限與最高上限均減至一半（50%）`;
+        } else if (mode === `recidivism`) {
+          descEl.textContent = `累犯（第 48 條）：不可申訴日起 1 年內且距上次不足 5 年再犯同類違法，罰款下限提高四分之一（+25%），上限維持不變`;
+        } else {
+          descEl.textContent = `標準故意違法（第 41 條）：橫條顯示各類別行政違法行為的法定最低至最高罰款區間（澳門元）`;
+        }
+      }
+      renderPenaltyChart();
+      persistState();
+    }
+
+    function renderPenaltyChart() {
+      const canvas = document.getElementById(`penalty-chart`);
+      if (!canvas || typeof Chart === `undefined`) return;
+
+      const styles = getComputedStyle(document.documentElement);
+      const cNavy = styles.getPropertyValue(`--data-1`).trim();
+      const cBrass = styles.getPropertyValue(`--data-2`).trim();
+      const cGreen = styles.getPropertyValue(`--data-3`).trim();
+      const cGrid = styles.getPropertyValue(`--outline-variant`).trim();
+      const cInk = styles.getPropertyValue(`--on-surface`).trim();
+      const cMuted = styles.getPropertyValue(`--on-surface-variant`).trim();
+
+      const rows = getPenaltyDataset(appState.penaltyMode);
+      const barColor = appState.penaltyMode === `negligence`
+        ? cGreen
+        : (appState.penaltyMode === `recidivism` ? cBrass : cNavy);
+
+      const chartData = {
+        labels: rows.map((r) => r.label),
+        datasets: [
+          {
+            label: `法定罰款區間 (MOP)`,
+            data: rows.map((r) => [r.min, r.max]),
+            backgroundColor: barColor,
+            borderWidth: 0,
+            borderRadius: 2,
+            barPercentage: 0.55
+          }
+        ]
+      };
+
+      const options = {
+        indexAxis: `y`,
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: function (ctx) {
+                const raw = ctx.raw;
+                return `MOP ${Number(raw[0]).toLocaleString(`en-US`)} 至 MOP ${Number(raw[1]).toLocaleString(`en-US`)}`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            min: 0,
+            max: 110000,
+            grid: { color: cGrid },
+            ticks: {
+              color: cMuted,
+              callback: function (value) {
+                return value === 0 ? `0` : `${value / 1000}k`;
+              }
+            },
+            title: {
+              display: true,
+              text: `罰款金額（澳門元 MOP）`,
+              color: cInk
+            }
+          },
+          y: {
+            grid: { display: false },
+            ticks: {
+              color: cInk,
+              font: { size: 12, weight: `600` }
+            }
+          }
+        }
+      };
+
+      if (penaltyChartInstance) {
+        penaltyChartInstance.data = chartData;
+        penaltyChartInstance.update();
+      } else {
+        penaltyChartInstance = new Chart(canvas, {
+          type: `bar`,
+          data: chartData,
+          options: options
+        });
+      }
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById(`checklist-container`);
+      if (!container) return;
+
+      container.innerHTML = CHECKLIST_ITEMS.map((item) => {
+        const isChecked = appState.checkedIds.includes(item.id);
+        return `
+          <label class="check-item ${isChecked ? `is-done` : ``}" for="${item.id}">
+            <input type="checkbox" id="${item.id}" ${isChecked ? `checked` : ``} onchange="toggleChecklistItem('${item.id}')">
+            <span>
+              <span class="check-item-title">${item.title}</span>
+              <span class="check-item-desc">${item.desc}</span>
+            </span>
+            <span class="stamp-tag ${isChecked ? `stamp-tag--positive` : ``}">${item.tag}</span>
+          </label>
+        `;
+      }).join(``);
+
+      updateChecklistSummary();
+    }
+
+    function toggleChecklistItem(itemId) {
+      const idx = appState.checkedIds.indexOf(itemId);
+      if (idx === -1) {
+        appState.checkedIds.push(itemId);
+      } else {
+        appState.checkedIds.splice(idx, 1);
+      }
+      renderChecklist();
+      persistState();
+    }
+
+    function updateChecklistSummary() {
+      const done = appState.checkedIds.length;
+      const total = CHECKLIST_ITEMS.length;
+      const pct = Math.round((done / total) * 100);
+
+      const statusLine = document.getElementById(`checklist-status-line`);
+      const asideFill = document.getElementById(`aside-progress-fill`);
+      const asideText = document.getElementById(`aside-progress-text`);
+
+      if (statusLine) {
+        statusLine.textContent = done === 0
+          ? `目前尚未勾選任何項目（共 ${total} 項）。請依業務類型逐項核對，勾選進度會自動保存。`
+          : (done === total
+            ? `已完成全部 ${total} 項合規自查（100%），建議匯出紀錄存檔備查。`
+            : `已完成 ${done} / ${total} 項（${pct}%），尚餘 ${total - done} 項待核對。`);
+      }
+      if (asideFill) asideFill.style.width = `${pct}%`;
+      if (asideText) asideText.textContent = `已完成 ${done} / ${total} 項 (${pct}%)`;
+    }
+
+    function resetChecklist(btn) {
+      const feedbackEl = document.getElementById(`checklist-feedback`);
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `再按一次確認重設`;
+        if (feedbackEl) feedbackEl.textContent = `請再次點擊「重設清單」以清除所有勾選進度。`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `重設清單`;
+      }
+      appState.checkedIds = [];
+      renderChecklist();
+      persistState();
+      if (feedbackEl) feedbackEl.textContent = `已重設所有自查勾選項目。`;
+    }
+
+    function exportChecklist() {
+      const lines = [
+        `二零二七澳門《廣告法》新制合規自查紀錄`,
+        `依據：第 7/2026 號法律《廣告法》及第 36/2026 號行政法規《廣告法施行細則》`,
+        `完成進度：${appState.checkedIds.length} / ${CHECKLIST_ITEMS.length} 項`,
+        `--------------------------------------------------`
+      ];
+      CHECKLIST_ITEMS.forEach((item, index) => {
+        const mark = appState.checkedIds.includes(item.id) ? `[已完成]` : `[待處理]`;
+        lines.push(`${index + 1}. ${mark} (${item.tag}) ${item.title}`);
+        lines.push(`   ${item.desc}`);
+      });
+
+      const content = lines.join(`\n`);
+      const feedbackEl = document.getElementById(`checklist-feedback`);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `macau-advertising-law-2027-checklist.txt`
+        });
+        if (feedbackEl) feedbackEl.textContent = `已匯出合規自查紀錄（macau-advertising-law-2027-checklist.txt）。`;
+      } else {
+        const blob = new Blob([content], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement(`a`);
+        link.href = url;
+        link.download = `macau-advertising-law-2027-checklist.txt`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+        if (feedbackEl) feedbackEl.textContent = `已產生並下載合規自查紀錄文字檔。`;
+      }
+    }
+
+    function updateCountdown() {
+      const badge = document.getElementById(`countdown-badge`);
+      if (!badge) return;
+      const target = new Date(2027, 0, 1);
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const diffDays = Math.ceil((target.getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
+      if (diffDays > 0) {
+        badge.textContent = `距離生效尚餘 ${diffDays} 日`;
+      } else if (diffDays === 0) {
+        badge.textContent = `今日（2027年1月1日）正式生效`;
+      } else {
+        badge.textContent = `已於 2027年1月1日 正式生效`;
+      }
+    }
+
+    function setupScrollSpy() {
+      const links = document.querySelectorAll(`.toc-link`);
+      const sections = document.querySelectorAll(`.section-block`);
+      if (!links.length || !sections.length || typeof IntersectionObserver === `undefined`) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute(`id`);
+            links.forEach((l) => {
+              l.classList.toggle(`is-active`, l.getAttribute(`href`) === `#${id}`);
+            });
+          }
+        });
+      }, { rootMargin: `-15% 0px -70% 0px`, threshold: 0.05 });
+
+      sections.forEach((sec) => observer.observe(sec));
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState({
+            selectedRole: appState.selectedRole,
+            selectedSector: appState.selectedSector,
+            penaltyMode: appState.penaltyMode,
+            checkedIds: appState.checkedIds
+          });
+        } catch (err) {
+          /* Ignore persistence errors in standalone preview */
+        }
+      }
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (saved.selectedRole && ROLE_DATA[saved.selectedRole]) {
+              appState.selectedRole = saved.selectedRole;
+            }
+            if (saved.selectedSector && SECTOR_DATA[saved.selectedSector]) {
+              appState.selectedSector = saved.selectedSector;
+            }
+            if (saved.penaltyMode) {
+              appState.penaltyMode = saved.penaltyMode;
+            }
+            if (Array.isArray(saved.checkedIds)) {
+              appState.checkedIds = saved.checkedIds.filter((id) => CHECKLIST_ITEMS.some((c) => c.id === id));
+            }
+          }
+        } catch (err) {
+          /* Fallback to default state */
+        }
+      }
+
+      updateCountdown();
+      selectRole(appState.selectedRole);
+      selectSector(appState.selectedSector);
+      updateSignageCalc();
+      setPenaltyMode(appState.penaltyMode);
+      renderChecklist();
+      setupScrollSpy();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, function () {
+      initApp();
+    });
+  </script>
+</body>
+</html>
